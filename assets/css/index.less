@@ -1,0 +1,428 @@
+// @import "./modules/reset.less";
+@import "./modules/variables.less";
+@import './theme/index.css';
+@import '../iconfont/iconfont.css';
+
+[class*=" blq-icon-"],
+[class^=blq-icon-] {
+    font-family: iconfont !important;
+    speak: none;
+    font-style: normal;
+    font-weight: 400;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    vertical-align: middle;
+    display: inline-block;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale
+}
+
+*,
+:after,
+:before {
+    box-sizing: content-box;
+}
+
+.clearfix {
+    &::after {
+        content: "";
+        display: table;
+        height: 0;
+        line-height: 0;
+        visibility: hidden;
+        clear: both;
+    }
+}
+
+.contents {
+    width: 100%;
+    display: flex;
+    min-height: calc(100% - 60px);
+    justify-content: space-between;
+}
+
+.beautify-scroll-def {
+    overflow-y: auto;
+
+    &::-webkit-scrollbar-thumb {
+        background-color: rgba(14, 59, 150, 0);
+        background-clip: padding-box;
+        border-radius: 4px;
+    }
+
+    &:hover {
+        &::-webkit-scrollbar-thumb {
+            background-color: rgba(14, 59, 150, 0.5);
+            background-clip: padding-box;
+            border-radius: 4px;
+        }
+    }
+
+    &::-webkit-scrollbar-track-piece {
+        background-color: transparent;
+    }
+
+    &::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+    }
+
+    &::-webkit-scrollbar-thumb:hover {
+        background-color: rgba(14, 59, 150, .8);
+    }
+}
+
+.orderNum {
+    color: #00b8ff;
+}
+
+.yh-big-input {
+    width: 253px;
+    height: 14px;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, .53);
+    border-radius: 4px;
+    color: #fff;
+    padding: 6px 10px;
+    font-size: 14px;
+    transition: border-color 0.2s cubic-bezier(0.645, 0.045, 0.355, 1);
+
+    &:focus {
+        outline: none;
+        border-color: #31abe3;
+    }
+}
+
+.yh-big-el-input {
+    width: 253px;
+    font-size: 14px;
+
+    .el-input__inner {
+        padding: 6px 10px;
+        border: 1px solid rgba(255, 255, 255, .53);
+        background-color: transparent;
+        font-size: 14px;
+        line-height: 1;
+        color: #fff;
+
+        &:hover {
+            border-color: rgba(255, 255, 255, .8);
+        }
+
+        &:focus {
+            outline: none;
+            border-color: #31abe3;
+        }
+    }
+}
+
+.yh-big-button {
+    width: 53px;
+    height: 26px;
+    background: #00b1d6;
+    border-radius: 4px;
+    border-width: 1px;
+    border: none;
+    cursor: pointer;
+    color: #fff;
+    font-size: 15px;
+
+    &:hover,
+    &:focus {
+        background: #0597b4;
+    }
+}
+
+.float-r {
+    float: right;
+}
+
+.float-l {
+    float: left;
+}
+
+.fw-b {
+    font-weight: bold;
+}
+
+.title-item {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.ve-table {
+    @border-color: #525371;
+    box-sizing: border-box;
+
+    .ve-table-container {
+        &::-webkit-scrollbar-track-piece {
+            background-color: transparent;
+        }
+
+        &::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+
+        &::-webkit-scrollbar-thumb {
+            background-color: rgba(14, 59, 150, 0.5);
+            background-clip: padding-box;
+            border-radius: 4px;
+        }
+
+        &::-webkit-scrollbar-thumb:hover {
+            background-color: rgba(14, 59, 150, .8);
+        }
+
+        .ve-table-content {
+            &::after {
+                content: "";
+                position: absolute;
+                top: 0;
+                right: 0px;
+                width: 1px;
+                height: 100%;
+                background-color: @border-color;
+                z-index: 20;
+            }
+        }
+    }
+
+    &.ve-table-border-around {
+        border-color: @border-color;
+    }
+
+    .ve-table-container table.ve-table-content thead.ve-table-header tr.ve-table-header-tr {
+        height: 34px;
+        box-sizing: border-box;
+
+        th.ve-table-header-th {
+            background: #04004E;
+            color: #FFF;
+            border-color: @border-color;
+            box-sizing: border-box;
+            line-height: 1;
+        }
+    }
+
+    .ve-table-container table.ve-table-content tbody.ve-table-body {
+
+        tr.ve-table-body-tr td.ve-table-body-td,
+        tr.ve-table-expand-tr td.ve-table-body-td,
+        tr.ve-table-body-tr td.ve-table-expand-td,
+        tr.ve-table-expand-tr td.ve-table-expand-td {
+            background: transparent;
+            color: #FFF;
+            border-color: @border-color;
+            box-sizing: border-box;
+        }
+
+        tr.ve-table-body-tr,
+        tr.ve-table-expand-tr {
+            height: 34px;
+            box-sizing: border-box;
+        }
+
+        &.ve-table-row-hover tr.ve-table-body-tr:hover td {
+            background-color: rgba(0, 0, 0, .22);
+            box-sizing: border-box;
+        }
+    }
+
+    .ve-table-container .ve-table-border-x th,
+    .ve-table-container .ve-table-border-x td {
+        border-color: @border-color;
+        box-sizing: border-box;
+    }
+}
+
+// 颜色工具类 - 使用 LESS 递归循环
+// 假设 @colors 定义在 variables.less 中，格式为：@colors: primary #1A5CD7, info-1 #4394e4, ...;
+// 如果没有，需要先定义。这里提供两种常见格式的兼容写法。
+
+// 方式1：如果 @colors 是逗号分隔的键值对列表
+.generate-color-classes(@i: 1) when (@i <=length(@colors)) {
+    @pair: extract(@colors, @i);
+    @key: extract(@pair, 1);
+    @value: extract(@pair, 2);
+
+    .text-@{key} {
+        color: @value;
+    }
+
+    .bg-@{key} {
+        background-color: @value;
+    }
+
+    .generate-color-classes(@i + 1);
+}
+
+// 如果 @colors 定义如下，请取消注释下面的示例定义
+// @colors:
+//   primary #1A5CD7,
+//   info-1 #4394e4,
+//   info #4b67af,
+//   white #ffffff,
+//   light #f9f9f9,
+//   grey-1 #999999,
+//   grey #666666,
+//   dark-1 #5f5f5f,
+//   dark #222222,
+//   black-1 #171823,
+//   black #000000,
+//   icon #5cd9e8;
+
+// .generate-color-classes();
+
+// 对齐
+.text-left {
+    text-align: left !important;
+}
+
+.text-center {
+    text-align: center !important;
+}
+
+.text-right {
+    text-align: right !important;
+}
+
+// flex 布局工具类 - 假设 @flex-jc 和 @flex-ai 定义在 variables.less 中
+// 示例定义格式：@flex-jc: start flex-start, end flex-end, center center, between space-between, around space-around, evenly space-evenly;
+// 示例定义格式：@flex-ai: start flex-start, end flex-end, center center, stretch stretch;
+
+.generate-jc-classes(@i: 1) when (@i <=length(@flex-jc)) {
+    @pair: extract(@flex-jc, @i);
+    @key: extract(@pair, 1);
+    @value: extract(@pair, 2);
+
+    .jc-@{key} {
+        justify-content: @value;
+    }
+
+    .generate-jc-classes(@i + 1);
+}
+
+.generate-ai-classes(@i: 1) when (@i <=length(@flex-ai)) {
+    @pair: extract(@flex-ai, @i);
+    @key: extract(@pair, 1);
+    @value: extract(@pair, 2);
+
+    .ai-@{key} {
+        align-items: @value;
+    }
+
+    .generate-ai-classes(@i + 1);
+}
+
+// .generate-jc-classes();
+// .generate-ai-classes();
+
+// 字体大小 - 假设 @font-sizes 和 @base-font-size 定义在 variables.less 中
+// 示例定义格式：@font-sizes: xxs 0.1, xs 0.125, sm 0.2875, md 0.1625, lg 0.175, xl 0.2, xxl 0.225, xxxl 0.25;
+// @base-font-size: 0.2rem;
+
+.generate-font-classes(@i: 1) when (@i <=length(@font-sizes)) {
+    @pair: extract(@font-sizes, @i);
+    @key: extract(@pair, 1);
+    @value: extract(@pair, 2);
+
+    .fs-@{key} {
+        font-size: @value * @base-font-size;
+    }
+
+    .generate-font-classes(@i + 1);
+}
+
+// .generate-font-classes();
+
+// spacing 间距工具类 - 假设 @spacing-types, @spacing-directions, @spacing-base-size, @spacing-sizes 定义在 variables.less 中
+// 示例定义格式：
+// @spacing-types: m margin, p padding;
+// @spacing-directions: t top, r right, b bottom, l left;
+// @spacing-base-size: 0.5rem;
+// @spacing-sizes: 0 0, 1 0.5, 2 1, 3 1.5, 4 2, 5 2.5;
+
+.generate-spacing-classes() {
+
+    // 遍历 spacing-types
+    .generate-types(@i: 1) when (@i <=length(@spacing-types)) {
+        @typePair: extract(@spacing-types, @i);
+        @typeKey: extract(@typePair, 1);
+        @typeProp: extract(@typePair, 2);
+
+        // 四个方向全等 (m-1)
+        .generate-sizes(@j: 1) when (@j <=length(@spacing-sizes)) {
+            @sizePair: extract(@spacing-sizes, @j);
+            @sizeKey: extract(@sizePair, 1);
+            @sizeVal: extract(@sizePair, 2);
+
+            .@{typeKey}-@{sizeKey} {
+                @{typeProp}: @sizeVal * @spacing-base-size;
+            }
+
+            .generate-sizes(@j + 1);
+        }
+
+        .generate-sizes();
+
+        // 水平方向 (mx-1) 和 垂直方向 (my-1)
+        .generate-sizes-xy(@j: 1) when (@j <=length(@spacing-sizes)) {
+            @sizePair: extract(@spacing-sizes, @j);
+            @sizeKey: extract(@sizePair, 1);
+            @sizeVal: extract(@sizePair, 2);
+
+            .@{typeKey}x-@{sizeKey} {
+                @{typeProp}-left: @sizeVal * @spacing-base-size;
+                @{typeProp}-right: @sizeVal * @spacing-base-size;
+            }
+
+            .@{typeKey}y-@{sizeKey} {
+                @{typeProp}-top: @sizeVal * @spacing-base-size;
+                @{typeProp}-bottom: @sizeVal * @spacing-base-size;
+            }
+
+            .generate-sizes-xy(@j + 1);
+        }
+
+        .generate-sizes-xy();
+
+        // 单个方向 (mt-1)
+        .generate-directions(@k: 1) when (@k <=length(@spacing-directions)) {
+            @dirPair: extract(@spacing-directions, @k);
+            @dirKey: extract(@dirPair, 1);
+            @dirProp: extract(@dirPair, 2);
+
+            .generate-sizes-dir(@l: 1) when (@l <=length(@spacing-sizes)) {
+                @sizePair: extract(@spacing-sizes, @l);
+                @sizeKey: extract(@sizePair, 1);
+                @sizeVal: extract(@sizePair, 2);
+
+                .@{typeKey}@{dirKey}-@{sizeKey} {
+                    @{typeProp}-@{dirProp}: @sizeVal * @spacing-base-size;
+                }
+
+                .generate-sizes-dir(@l + 1);
+            }
+
+            .generate-sizes-dir();
+
+            .generate-directions(@k + 1);
+        }
+
+        .generate-directions();
+
+        // 零值快捷方式
+        .@{typeKey} {
+            @{typeProp}: 0;
+        }
+
+        .generate-types(@i + 1);
+    }
+
+    .generate-types();
+}
+
+// .generate-spacing-classes();

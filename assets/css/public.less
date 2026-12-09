@@ -1,0 +1,135 @@
+@import url('../../components/index.less');
+
+// ================= 基础 Flex 布局 =================
+.flex {
+  display: flex;
+}
+
+.flex-direction {
+  flex-direction: column;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+// Align Items
+.align-start { align-items: flex-start; }
+.align-end { align-items: flex-end; }
+.align-center { align-items: center; }
+.align-stretch { align-items: stretch; }
+
+// Align Self
+.self-start { align-self: flex-start; }
+.self-center { align-self: center; }
+.self-end { align-self: flex-end; }
+.self-stretch { align-self: stretch; }
+
+// Justify Content
+.justify-start { justify-content: flex-start; }
+.justify-end { justify-content: flex-end; }
+.justify-center { justify-content: center; }
+.justify-between { justify-content: space-between; }
+.justify-around { justify-content: space-around; }
+
+// ================= 循环生成工具类 (最终修正版) =================
+
+// 1. Flex 倍数 (0-12)
+.flex-loop(@i) when (@i >= 0) {
+  .rdx-flex-@{i} { flex: @i; }
+  .flex-loop((@i - 1));
+}
+.flex-loop(12);
+
+// 2. 字体大小 (9-50)
+.font-loop(@i) when (@i >= 9) {
+  .rdx-font-@{i} { font-size: @i + px; }
+  .font-loop((@i - 1));
+}
+.font-loop(50);
+
+// 3. 圆角 (2-50)
+.radius-loop(@i) when (@i >= 2) {
+  .rdx-radius-@{i} { border-radius: @i + px; }
+  .radius-loop((@i - 1));
+}
+.radius-loop(50);
+
+// 4. 行高 (10-50)
+.line-height-loop(@i) when (@i >= 10) {
+  .rdx-line-height-@{i} { line-height: @i + px; }
+  .line-height-loop((@i - 1));
+}
+.line-height-loop(50);
+
+// 5. 间距 Margin & Padding (0-80)
+// 为了彻底避免语法错误，这里生成 0-80 的所有数值
+// 虽然比 SCSS 原版多生成了一些奇数类，但能保证 100% 编译通过且无报错
+.spacing-loop(@i) when (@i >= 0) {
+  .rdx-m-@{i} { margin: @i + px !important; }
+  .rdx-p-@{i} { padding: @i + px !important; }
+
+  // 生成方向类名
+  .rdx-m-l-@{i} { margin-left: @i + px !important; }
+  .rdx-m-t-@{i} { margin-top: @i + px !important; }
+  .rdx-m-r-@{i} { margin-right: @i + px !important; }
+  .rdx-m-b-@{i} { margin-bottom: @i + px !important; }
+
+  .rdx-p-l-@{i} { padding-left: @i + px !important; }
+  .rdx-p-t-@{i} { padding-top: @i + px !important; }
+  .rdx-p-r-@{i} { padding-right: @i + px !important; }
+  .rdx-p-b-@{i} { padding-bottom: @i + px !important; }
+
+  // 自定义左右/上下
+  .rdx-p-lr-@{i} {
+    padding-left: @i + px !important;
+    padding-right: @i + px !important;
+  }
+  .rdx-p-tb-@{i} {
+    padding-top: @i + px !important;
+    padding-bottom: @i + px !important;
+  }
+
+  .spacing-loop((@i - 1));
+}
+.spacing-loop(80);
+
+// ================= 其他通用样式 =================
+i { font-style: normal; }
+
+.position-re { position: relative; }
+.position-ab { position: absolute; z-index: 9; }
+.position-fixed {
+  position: fixed;
+  background: rgba(92, 116, 143, 0.45);
+  width: 100%;
+  height: 100%;
+  left: 0px;
+  top: 0px;
+  z-index: 10;
+}
+
+.round { border-radius: 50%; }
+.font-strong { font-weight: bold; }
+
+// 注意：确保你的项目中定义了 @del-color 和 @primary-color 变量
+.color-del { color: #ff0000; }
+.color-primary { color: @primary-color; }
+
+.color-remark { color: #666666; }
+.color-9 { color: #999999; }
+.color-green { color: #38a800; }
+
+.bg-white { background-color: white; }
+.line-bottom { border-bottom: 1px solid #eeeeee; }
+.button-pointer { cursor: pointer; }
+.box-shadow-item { box-shadow: 0px 0px 4px 0px rgba(45, 45, 46, 0.1); }
+
+.search-form .search-form-item label {
+  text-align: right;
+  padding-right: 6px;
+}
+
+.break-all { word-break: break-all; }
+.blocks { width: 100%; height: 100%; }
+.cursor-pointer { cursor: pointer; }

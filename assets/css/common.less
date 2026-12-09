@@ -1,0 +1,69 @@
+.eclicape {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.hiddenScroll {
+    overflow-y: scroll;
+}
+
+.hiddenScroll::-webkit-scrollbar {
+    width: 0;
+}
+
+.contentNoScroll {
+    // overflow-y: scroll;
+}
+
+.contentNoScroll::-webkit-scrollbar {
+    // display: none;
+}
+
+.innerContainer::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+    border-radius: 4px;
+    background-color: transparent;
+}
+
+.innerContainer::-webkit-scrollbar-thumb {
+    border-radius: 4px;
+    background-color: #7993a8;
+}
+
+.innerbox {
+    overflow: auto;
+}
+
+.innerbox::-webkit-scrollbar {
+    width: 4px;
+
+    height: 4px;
+    border-radius: 4px;
+    background-color: transparent;
+}
+
+.innerbox::-webkit-scrollbar-thumb {
+    border-radius: 4px;
+    background-color: #7993a8;
+}
+
+// /deep/.ant-table-body {
+//     &::-webkit-scrollbar {
+//         width: 5px;
+//         height: 5px;
+//     }
+
+//     &::-webkit-scrollbar-thumb {
+//         border-radius: 5px;
+//         -webkit-box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.2);
+//         background: #7993a8;
+//     }
+
+//     &::-webkit-scrollbar-track {
+//         -webkit-box-shadow: 0;
+//         border-radius: 0;
+//         background: #191f28;
+//     }
+// }
