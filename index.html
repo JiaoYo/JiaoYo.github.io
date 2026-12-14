@@ -1,4 +1,13 @@
-<!DOCTYPE html><html lang="zh-cmn-Hans"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="logo.png"><title></title><style>.BMap_cpyCtrl {
+<!DOCTYPE html><html lang=en><head><meta charset=UTF-8><meta name=description content=""><meta name=renderer content=ie-comp><meta http-equiv=X-UA-Compatible content="ie=edge"><link rel="shortcut icon" href=favicon.ico type=image/x-icon><link rel=stylesheet href=font/iconfont.css><style>.amap-logo {
+            display: none !important;
+        }
+
+        .amap-copyright {
+            bottom: -100px;
+            display: none;
+        }
+
+        .BMap_cpyCtrl {
             display: none;
         }
 
@@ -6,133 +15,117 @@
             display: none;
         }
 
-        #loading-mask {
-            position: fixed;
-            left: 0;
-            top: 0;
-            height: 100%;
-            width: 100%;
-            background: #fff;
-            user-select: none;
-            z-index: 9999;
-            overflow: hidden
+        .el-cascader-menu {
+            overflow: hidden !important;
+            height: 260px !important;
         }
 
-        .loading-wrapper {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -100%)
+        .el-cascader {
+            width: 100% !important;
         }
 
-        .loading-dot {
-            animation: antRotate 1.2s infinite linear;
-            transform: rotate(45deg);
-            position: relative;
-            display: inline-block;
-            font-size: 64px;
-            width: 64px;
-            height: 64px;
-            box-sizing: border-box
+        .el-cascader-menu .el-scrollbar__wrap {
+            overflow-x: auto !important;
         }
 
-        .loading-dot i {
-            width: 22px;
-            height: 22px;
-            position: absolute;
-            display: block;
-            background-color: #1890ff;
-            border-radius: 100%;
-            transform: scale(.75);
-            transform-origin: 50% 50%;
-            opacity: .3;
-            animation: antSpinMove 1s infinite linear alternate
+        .el-dialog {
+            padding-right: 30px;
         }
 
-        .loading-dot i:nth-child(1) {
-            top: 0;
-            left: 0
+        .el-slider__marks-text {
+            width: 30px;
+            font-size: 12px !important;
         }
 
-        .loading-dot i:nth-child(2) {
-            top: 0;
-            right: 0;
-            -webkit-animation-delay: .4s;
-            animation-delay: .4s
+        .el-popover {
+            max-height: 500px !important;
+            overflow-y: auto !important;
+            overflow-x: hidden !important;
         }
 
-        .loading-dot i:nth-child(3) {
-            right: 0;
-            bottom: 0;
-            -webkit-animation-delay: .8s;
-            animation-delay: .8s
+        .el-select-dropdown .el-scrollbar__wrap {
+            margin: 0 !important;
         }
 
-        .loading-dot i:nth-child(4) {
-            bottom: 0;
-            left: 0;
-            -webkit-animation-delay: 1.2s;
-            animation-delay: 1.2s
+        .el-select-dropdown .el-scrollbar__wrap::-webkit-scrollbar {
+            display: none;
+            overflow: hidden;
         }
 
-        @keyframes antRotate {
-            to {
-                -webkit-transform: rotate(405deg);
-                transform: rotate(405deg)
-            }
+        .el-tooltip__popper {
+            max-width: 80%;
+            max-height: 600px;
+            overflow-y: auto;
+            padding-bottom: 5px !important;
         }
 
-        @-webkit-keyframes antRotate {
-            to {
-                -webkit-transform: rotate(405deg);
-                transform: rotate(405deg)
-            }
+        .el-tooltip__popper::-webkit-scrollbar {
+            display: none;
         }
 
-        @keyframes antSpinMove {
-            to {
-                opacity: 1
-            }
-        }
+        /* .el-popover::-webkit-scrollbar {
+            display: none;
+        } */
 
-        @-webkit-keyframes antSpinMove {
-            to {
-                opacity: 1
-            }
+        #pythonCodemirrorWrap .CodeMirror {
+            font-family: 'Consolas', 'Arial', '微软雅黑';
+            font-size: 14px;
+            height: calc(100vh - 106px) !important;
         }
 
         .tdt-control-copyright {
             display: none !important;
         }
 
-        .ant-tree-checkbox-inner::after {
-            left: 20% !important;
-            top: 45% !important;
+        .custom-compound-input {
+            display: flex;
+            border: 1px solid #DCDFE6;
+            border-radius: 4px;
+            overflow: hidden;
+            height: 32px; /* 设置高度 */
+            align-items: center;
+            line-height: 32px;
+            margin-top: 4px;
         }
 
-        .ant-radio-inner::after {
-            left: 4px !important;
-            top: 4px !important;
+        .custom-compound-input .left-input,
+        .custom-compound-input .right-input {
+            flex: 1;
         }
 
-        .ant-tree-checkbox-indeterminate .ant-tree-checkbox-inner::after {
-            left: 8px !important;
-            top: 8px !important;
+        .custom-compound-input .middle-select {
+            width: 80px;
+            border-left: 1px solid #DCDFE6;
+            border-right: 1px solid #DCDFE6;
+            border-radius: 0;
         }
 
-        .ant-time-picker-icon {
-            right: 11px !important;
-            line-height: 32px !important;
+        /* 移除内部边框 */
+        .custom-compound-input .el-input__inner {
+            border: none;
+            border-radius: 0;
         }
 
-        .ant-time-picker-input {
-            width: calc(100% - 22px) !important;
-            height: 32px !important;
-            line-height: 32px !important;
-            padding: 0 11px !important;
-        }</style><link rel="stylesheet" href="./font-awesome-4.7.0/css/font-awesome.min.css"><script src="./config.js"></script><script src="./jszip.min.js"></script><script src="./docx-preview.min.js"></script><script src="https://api.tianditu.gov.cn/api?v=4.0&tk=e8362a68d83e8fc452417127bc64137a"></script><script>if (localStorage.getItem("domainBaseInfo")) {
-            let domainBaseInfo = JSON.parse(localStorage.getItem("domainBaseInfo"));
-            document.title = domainBaseInfo.title;
-        } else {
-            document.title = '智慧后勤管理平台';
-        }</script><link href="css/app.75eb891a.css" rel="preload" as="style"><link href="css/npm.ant-design-vue.499b6743.css" rel="preload" as="style"><link href="css/npm.jiaminghi.68b44501.css" rel="preload" as="style"><link href="css/npm.vue-virt-list.74c8acf7.css" rel="preload" as="style"><link href="css/npm.vxe-table.ad9026c6.css" rel="preload" as="style"><link href="js/app.22d57dff.js" rel="preload" as="script"><link href="js/npm.ant-design-vue.ee42db48.js" rel="preload" as="script"><link href="js/npm.ant-design.0719fd59.js" rel="preload" as="script"><link href="js/npm.antv.f3f8e49b.js" rel="preload" as="script"><link href="js/npm.async-validator.15c0f0fb.js" rel="preload" as="script"><link href="js/npm.axios.4bd5fff7.js" rel="preload" as="script"><link href="js/npm.babel-polyfill.33f15369.js" rel="preload" as="script"><link href="js/npm.babel-runtime.0e362b96.js" rel="preload" as="script"><link href="js/npm.babel.165af7ac.js" rel="preload" as="script"><link href="js/npm.core-js.3ada0114.js" rel="preload" as="script"><link href="js/npm.dom-align.17be8a14.js" rel="preload" as="script"><link href="js/npm.echarts-wordcloud.748db820.js" rel="preload" as="script"><link href="js/npm.echarts.8f520704.js" rel="preload" as="script"><link href="js/npm.jiaminghi.3ec0935a.js" rel="preload" as="script"><link href="js/npm.lodash.5b8234a9.js" rel="preload" as="script"><link href="js/npm.moment.b69e747e.js" rel="preload" as="script"><link href="js/npm.resize-observer-polyfill.4148c8b9.js" rel="preload" as="script"><link href="js/npm.tinycolor2.5a354d4d.js" rel="preload" as="script"><link href="js/npm.v-charts.dd7677bf.js" rel="preload" as="script"><link href="js/npm.viser.e6d965bd.js" rel="preload" as="script"><link href="js/npm.vue-i18n.7b5b3c1e.js" rel="preload" as="script"><link href="js/npm.vue-router.cf20408d.js" rel="preload" as="script"><link href="js/npm.vue-virt-list.88de500f.js" rel="preload" as="script"><link href="js/npm.vue.b2ba6b98.js" rel="preload" as="script"><link href="js/npm.vuex.0d49165a.js" rel="preload" as="script"><link href="js/npm.vxe-table.9b48a454.js" rel="preload" as="script"><link href="js/npm.xe-utils.97e8060a.js" rel="preload" as="script"><link href="js/npm.zrender.4da60eea.js" rel="preload" as="script"><link href="js/vendors~app.fe075867.js" rel="preload" as="script"><link href="css/npm.ant-design-vue.499b6743.css" rel="stylesheet"><link href="css/npm.jiaminghi.68b44501.css" rel="stylesheet"><link href="css/npm.vxe-table.ad9026c6.css" rel="stylesheet"><link href="css/npm.vue-virt-list.74c8acf7.css" rel="stylesheet"><link href="css/app.75eb891a.css" rel="stylesheet"></head><body><div id="app"><div id="loading-mask"><div class="loading-wrapper"><span class="loading-dot loading-dot-spin"><i></i><i></i><i></i><i></i></span></div></div></div><script src="js/npm.core-js.3ada0114.js"></script><script src="js/npm.ant-design-vue.ee42db48.js"></script><script src="js/npm.echarts.8f520704.js"></script><script src="js/npm.jiaminghi.3ec0935a.js"></script><script src="js/npm.babel-polyfill.33f15369.js"></script><script src="js/npm.xe-utils.97e8060a.js"></script><script src="js/npm.lodash.5b8234a9.js"></script><script src="js/npm.moment.b69e747e.js"></script><script src="js/npm.vxe-table.9b48a454.js"></script><script src="js/npm.babel-runtime.0e362b96.js"></script><script src="js/npm.zrender.4da60eea.js"></script><script src="js/npm.babel.165af7ac.js"></script><script src="js/npm.axios.4bd5fff7.js"></script><script src="js/npm.viser.e6d965bd.js"></script><script src="js/npm.vue-virt-list.88de500f.js"></script><script src="js/npm.ant-design.0719fd59.js"></script><script src="js/npm.echarts-wordcloud.748db820.js"></script><script src="js/npm.antv.f3f8e49b.js"></script><script src="js/npm.vue.b2ba6b98.js"></script><script src="js/npm.async-validator.15c0f0fb.js"></script><script src="js/npm.dom-align.17be8a14.js"></script><script src="js/npm.resize-observer-polyfill.4148c8b9.js"></script><script src="js/npm.tinycolor2.5a354d4d.js"></script><script src="js/npm.v-charts.dd7677bf.js"></script><script src="js/npm.vue-i18n.7b5b3c1e.js"></script><script src="js/npm.vue-router.cf20408d.js"></script><script src="js/npm.vuex.0d49165a.js"></script><script src="js/vendors~app.fe075867.js"></script><script src="js/app.22d57dff.js"></script></body></html>
+        .coze-app-sdk {
+            box-sizing: border-box; /* 盒模型规则：iframe的宽高会包含内容、内边距和边框，避免添加样式后整体尺寸变大 */
+            padding: 4px;          /* 为iframe内部内容添加4px内边距，避免内容紧贴边缘 */
+        }</style><script src=javascripts/jquery.js></script><script src=javascripts/bootstrap-treeview.js></script><script src=js/luaparse.js></script><script src=js/decimal.js></script><script src=//mapv.baidu.com/build/mapv.min.js></script><script src=https://code.bdstatic.com/npm/mapvgl@1.0.0-beta.189/dist/mapvgl.min.js></script><script src=https://res.wx.qq.com/connect/zh_CN/htmledition/js/wxLogin.js></script><script>window.SITE_CONFIG = {};
+        window.SITE_CONFIG['version'] = 'v2.0.0';
+        window.SITE_CONFIG['nodeEnv'] = 'prod';
+        window.SITE_CONFIG['apiURL'] = '';                      // api请求地址
+        window.SITE_CONFIG['socketUrl'] = '';                      // webscoket请求地址
+        window.SITE_CONFIG['storeState'] = {};                  // vuex本地储存初始化状态（用于不刷新页面的情况下，也能重置初始化项目中所有状态）
+        window.SITE_CONFIG['contentTabDefault'] = {             // 内容标签页默认属性对象
+            'name': '',        // 名称, 由 this.$route.name 自动赋值（默认，名称 === 路由名称 === 路由路径）
+            'params': {},      // 参数, 由 this.$route.params 自动赋值
+            'query': {},       // 查询参数, 由 this.$route.query 自动赋值
+            'menuId': '',      // 菜单id（用于选中侧边栏菜单，与this.$store.state.sidebarMenuActiveName进行匹配）
+            'title': '',       // 标题
+            'isTab': true,     // 是否通过tab展示内容?
+            'iframeURL': ''    // 是否通过iframe嵌套展示内容? (以http[s]://开头, 自动匹配)
+        };
+        window.SITE_CONFIG['menuList'] = [];                     // 左侧菜单列表（后台返回，未做处理）
+        window.SITE_CONFIG['permissions'] = [];                  // 页面按钮操作权限（后台返回，未做处理）
+        window.SITE_CONFIG['dynamicRoutes'] = [];                // 动态路由列表
+        window.SITE_CONFIG['dynamicMenuRoutes'] = [];            // 动态(菜单)路由列表
+        window.SITE_CONFIG['dynamicMenuRoutesHasAdded'] = false; // 动态(菜单)路由是否已经添加的状态标示（用于判断是否需要重新拉取数据并进行动态添加操作）</script><script>window.SITE_CONFIG['apiURL'] = 'http://172.20.1.184:8092/dingiiot-admin';</script><script>window.SITE_CONFIG['socketUrl'] = 'ws://172.20.1.184:8092/dingiiot-admin/';</script><meta name=buildTime content=2026-12-14T10:53:09.772Z><link href=css/vendors~app.a0d7e847.css rel=stylesheet><link href=css/app.525e529f.css rel=stylesheet></head><body><div id=app></div><script src=js/vendors~app.c25f673a.js></script><script src=js/app.e0d54a30.js></script></body></html>
