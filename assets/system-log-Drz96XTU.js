@@ -1,0 +1,1 @@
+import{c1 as e,ez as r,c3 as o,eA as i,eB as g}from"./index-kh_m7GHm.js";function s(t){return e()?i(t):o({url:"/sys/log/login/page",method:"get",params:t})}function c(t){return e()?r(t):o({url:"/sys/log/operation/page",method:"get",params:t})}function u(t){return e()?g(t):o({url:"/sys/log/error/page",method:"get",params:t})}export{s as a,c as b,u as f};

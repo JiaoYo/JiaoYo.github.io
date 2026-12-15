@@ -1,0 +1,1 @@
+import{d as e,e as a,o as s,a1 as t}from"./index-kh_m7GHm.js";const n={class:"ai-assistant-page"},o=e({name:"ai-assistant",__name:"index",setup(c){return(_,i)=>(s(),a("div",n))}}),r=t(o,[["__scopeId","data-v-c4614fc1"]]);export{r as default};
