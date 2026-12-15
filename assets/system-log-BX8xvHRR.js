@@ -1,1 +1,0 @@
-import{b$ as e,ey as r,c1 as o,ez as i,eA as g}from"./index-Cgg5yJUq.js";function s(t){return e()?i(t):o({url:"/sys/log/login/page",method:"get",params:t})}function u(t){return e()?r(t):o({url:"/sys/log/operation/page",method:"get",params:t})}function c(t){return e()?g(t):o({url:"/sys/log/error/page",method:"get",params:t})}export{s as a,u as b,c as f};
