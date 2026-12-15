@@ -1,1 +1,0 @@
-import{c1 as e,eA as r,c3 as o,eB as i,eC as g}from"./index-AfdpkBCT.js";function s(t){return e()?i(t):o({url:"/sys/log/login/page",method:"get",params:t})}function c(t){return e()?r(t):o({url:"/sys/log/operation/page",method:"get",params:t})}function u(t){return e()?g(t):o({url:"/sys/log/error/page",method:"get",params:t})}export{s as a,c as b,u as f};
