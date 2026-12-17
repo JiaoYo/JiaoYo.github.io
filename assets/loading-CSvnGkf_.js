@@ -1,0 +1,1 @@
+import{d as a,e as s,o as n,f as t,R as c,H as r}from"./index-moXJISc3.js";const l={class:"loader-overlay"},_=a({__name:"loading",props:{color:{default:"#1890ff"}},setup(e){const o=e;return(p,d)=>(n(),s("div",l,[t("div",{class:"loader",style:c({"--c":`no-repeat linear-gradient(${o.color} 0 0)`})},null,4)]))}}),f=r(_,[["__scopeId","data-v-c4fc24aa"]]);export{f as _};
