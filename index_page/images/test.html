@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>EMS拓扑图</title>
+<style>
+html,body,#main{
+    width:100%;
+    height:100%;
+    margin:0;
+}
+</style>
+</head>
+
+<body>
+
+<div id="main"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+
+<script>
+
+const data = {
+    name: 'EMS 网关汇总设备',
+    itemStyle: {
+        color: '#4e8df5'
+    },
+    children: [
+        {
+            name: '通道1',
+            itemStyle: { color: '#46b96b' },
+            children: [
+                {
+                    name: 'pems1 储能柜 用于计算',
+                    itemStyle: { color: '#ff9f43' }
+                },
+                {
+                    name: 'pcs1 pcs2 多个并联',
+                    itemStyle: { color: '#9b59b6' }
+                },
+                {
+                    name: '液冷1',
+                    itemStyle: { color: '#feca57' }
+                },
+                {
+                    name: '消防1',
+                    itemStyle: { color: '#ff6b6b' }
+                },
+                {
+                    name: 'bms2',
+                    itemStyle: { color: '#00cec9' }
+                },
+                {
+                    name: 'bms1',
+                    itemStyle: { color: '#00cec9' },
+                    children: [
+                        {
+                            name: '测点示例',
+                            itemStyle: {
+                                color: '#dfe6e9'
+                            }
+                        },
+                        {
+                            name: '电池包1温度',
+                            itemStyle: {
+                                color: '#dfe6e9'
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+
+        {
+            name: '通道2',
+            itemStyle: { color: '#46b96b' },
+            children: [
+                {
+                    name: 'pems2 储能柜2',
+                    itemStyle: { color: '#ff9f43' }
+                },
+                {
+                    name: 'pcs1 pcs2',
+                    itemStyle: { color: '#9b59b6' }
+                },
+                {
+                    name: 'bms1',
+                    itemStyle: { color: '#00cec9' }
+                },
+                {
+                    name: 'bms2',
+                    itemStyle: { color: '#00cec9' }
+                }
+            ]
+        },
+
+        {
+            name: '通道3',
+            itemStyle: { color: '#46b96b' },
+            children: [
+                {
+                    name: 'pems3 储能柜3',
+                    itemStyle: { color: '#ff9f43' }
+                },
+                {
+                    name: 'pcs1',
+                    itemStyle: { color: '#9b59b6' }
+                },
+                {
+                    name: 'bms1',
+                    itemStyle: { color: '#00cec9' }
+                }
+            ]
+        }
+    ]
+}
+const chart = echarts.init(document.getElementById('main'));
+
+chart.setOption({
+
+    tooltip:{},
+
+    series:[
+        {
+            type:'tree',
+
+            data:[data],
+
+            left:'5%',
+            right:'25%',
+            top:'5%',
+            bottom:'5%',
+
+            orient:'LR',
+
+            symbol:'rect',
+            symbolSize:[8,8],
+
+            expandAndCollapse:true,
+
+            initialTreeDepth:-1,
+
+            edgeShape:'polyline',
+
+            edgeForkPosition:'50%',
+
+          lineStyle: {
+    color: '#555',
+    width: 2,
+    curveness: 0.5
+},
+
+            label: {
+    position: 'right',
+    verticalAlign: 'middle',
+    align: 'left',
+    backgroundColor: '#ffffff',
+    borderRadius: 4,
+    borderColor: '#dcdfe6',
+    borderWidth: 1,
+    padding: [6, 12],
+    color: '#333',
+    fontSize: 13,
+    shadowBlur: 8,
+    shadowColor: 'rgba(0,0,0,.15)',
+    shadowOffsetY: 2
+},
+
+            leaves:{
+                label:{
+                    position:'right',
+                    align:'left'
+                }
+            },
+
+            animationDuration:500
+        }
+    ]
+})
+
+</script>
+
+</body>
+</html>

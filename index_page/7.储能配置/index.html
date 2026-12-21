@@ -1,0 +1,3547 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../6.%E5%82%A8%E8%83%BD%E7%9B%91%E6%8E%A7/">
+      
+      
+        <link rel="next" href="../8.%E7%AD%96%E7%95%A5%E9%85%8D%E7%BD%AE/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+    
+    
+      
+        <title>7.储能配置 - 储能网关帮助文档</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../css/print-site.css">
+    
+      <link rel="stylesheet" href="../../css/print-site-material.css">
+    
+      <link rel="stylesheet" href="../../assets/css/custom.css">
+    
+      <link rel="stylesheet" href="../../assets/css/simpleLightbox.min.css">
+    
+      <link rel="stylesheet" href="../../assets/css/jquery-editable-select.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../.." title="储能网关帮助文档" class="md-header__button md-logo" aria-label="储能网关帮助文档" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            储能网关帮助文档
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              7.储能配置
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="indigo"  aria-label="switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../1.%E4%B8%BB%E7%95%8C%E9%9D%A2%E4%B8%8E%E7%BD%91%E5%85%B3%E7%AE%A1%E7%90%86/" class="md-tabs__link">
+          
+  
+  
+  开始使用
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../drive_page/modbus-rtu%E9%87%87%E9%9B%86/" class="md-tabs__link">
+          
+  
+  
+  驱动帮助
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../about_page/about/" class="md-tabs__link">
+          
+  
+  
+  关于文档
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="储能网关帮助文档" class="md-nav__button md-logo" aria-label="储能网关帮助文档" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    储能网关帮助文档
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    开始使用
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    开始使用
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_1" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_1_1" id="__nav_1_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    云平台配置
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_1_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_1_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    云平台配置
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1.%E4%B8%BB%E7%95%8C%E9%9D%A2%E4%B8%8E%E7%BD%91%E5%85%B3%E7%AE%A1%E7%90%86/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1.主界面与网关管理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2.%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2.项目管理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../3.%E7%BD%91%E5%85%B3%E8%BF%9E%E6%8E%A5%E4%BA%91%E5%B9%B3%E5%8F%B0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3.网关连接云平台
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../4.%E7%BD%91%E5%85%B3%E5%9F%BA%E6%9C%AC%E9%85%8D%E7%BD%AE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4.网关基本配置
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_1_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_1_5" id="__nav_1_1_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5.工程基础配置
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_1_1_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_1_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    5.工程基础配置
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../5.%E5%B7%A5%E7%A8%8B%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    工程基础配置
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../5.1%E9%80%9A%E9%81%93%E7%AE%A1%E7%90%86/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5.1通道管理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../5.2%E8%AE%BE%E5%A4%87%E7%AE%A1%E7%90%86/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5.2设备管理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../5.3%E6%B5%8B%E7%82%B9%E7%AE%A1%E7%90%86/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5.3测点管理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../5.4%E8%BD%AC%E5%8F%91%E6%9C%8D%E5%8A%A1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5.4转发服务
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../6.%E5%82%A8%E8%83%BD%E7%9B%91%E6%8E%A7/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6.储能监控
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7.储能配置
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7.储能配置
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        告警配置
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="告警配置">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        查询
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        新增与编辑
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        恢复默认配置
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        批量删除
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pems" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PEMS告警
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="PEMS告警">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        查询
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        列表
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        确认告警
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        状态配置
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        物模型配置
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="物模型配置">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        查询
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        列表
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pems_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PEMS 系统点
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        分时电价
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="分时电价">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        电价配置
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        模板管理
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        统计来源
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_18" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        下发与同步
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_19" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        拓扑图维护
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="拓扑图维护">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        页面布局
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        挂载设备
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        调整拓扑
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_23" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        配置测点
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_24" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        架构校验与保存架构
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_25" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        诊断全部测点
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_26" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        策略配置
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="策略配置">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_27" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        同步策略
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_28" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        下发策略
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_29" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        策略变更提示
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_30" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        正在运行策略
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../8.%E7%AD%96%E7%95%A5%E9%85%8D%E7%BD%AE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8.策略配置
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../9.%E7%B3%BB%E7%BB%9F%E7%AE%A1%E7%90%86/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9.系统管理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_2" id="__nav_1_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    本地网页配置
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_1_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    本地网页配置
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E6%9C%AC%E5%9C%B0%E7%BD%91%E9%A1%B5%E7%AE%80%E4%BB%8B/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1.本地网页简介
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E6%9C%AC%E5%9C%B0%E7%B3%BB%E7%BB%9F%E7%AE%A1%E7%90%86/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2.系统管理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E6%9C%AC%E5%9C%B0%E7%BD%91%E5%85%B3%E8%B0%83%E8%AF%95/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3.网关本地连接
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E6%9C%AC%E5%9C%B0%E7%BD%91%E5%85%B3%E9%85%8D%E7%BD%AE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4.网关本地配置
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_2_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_2_5" id="__nav_1_2_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5.工程配置
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_1_2_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_2_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    5.工程配置
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E6%9C%AC%E5%9C%B0%E5%B7%A5%E7%A8%8B%E9%85%8D%E7%BD%AE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    工程配置
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E6%9C%AC%E5%9C%B0%E9%80%9A%E9%81%93%E9%85%8D%E7%BD%AE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5.1通道配置
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E6%9C%AC%E5%9C%B0%E8%AE%BE%E5%A4%87%E9%85%8D%E7%BD%AE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5.2设备配置
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E6%9C%AC%E5%9C%B0%E6%B5%8B%E7%82%B9%E9%85%8D%E7%BD%AE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5.3测点配置
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E6%B5%8B%E7%82%B9%E9%AB%98%E7%BA%A7%E5%8A%9F%E8%83%BD/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5.4测点高级功能
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_2_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_1_2_6" id="__nav_1_2_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6.储能监控
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_1_2_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1_2_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    6.储能监控
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E6%9C%AC%E5%9C%B0%E5%82%A8%E8%83%BD%E7%9B%91%E6%8E%A7/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    储能监控
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E6%9C%AC%E5%9C%B0%E8%AE%BE%E5%A4%87%E6%9F%A5%E8%AF%A2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6.1设备查询
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E6%9C%AC%E5%9C%B0%E7%AD%96%E7%95%A5%E8%B0%83%E5%BA%A6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6.2策略调度
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E6%9C%AC%E5%9C%B0%E7%AD%96%E7%95%A5%E9%85%8D%E7%BD%AE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6.3策略配置
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E6%9C%AC%E5%9C%B0%E5%91%8A%E8%AD%A6%E5%88%97%E8%A1%A8/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6.4告警列表
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E6%9C%AC%E5%9C%B0%E5%AE%9E%E6%97%B6%E6%95%B0%E6%8D%AE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6.5实时数据
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E6%9C%AC%E5%9C%B0%E5%8E%86%E5%8F%B2%E6%95%B0%E6%8D%AE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6.6历史数据
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E6%9C%AC%E5%9C%B0%E6%8C%87%E4%BB%A4%E6%BA%AF%E6%BA%90/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6.7指令溯源
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E6%9C%AC%E5%9C%B0%E6%94%B6%E7%9B%8A%E6%9F%A5%E8%AF%A2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6.8收益查询
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    驱动帮助
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    驱动帮助
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_1" id="__nav_2_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MODBUS协议
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    MODBUS协议
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../drive_page/modbus-rtu%E9%87%87%E9%9B%86/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    modbus-rtu采集(标准)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../drive_page/modbus-tcp%E9%87%87%E9%9B%86/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    modbus-tcp采集(标准)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../drive_page/modbus-rtu%E8%BD%AC%E5%8F%91/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    modbus-rtu转发(标准)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../drive_page/modbus-tcp%E8%BD%AC%E5%8F%91/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    modbus-tcp转发(标准)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    电力协议
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    电力协议
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2_1" id="__nav_2_2_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    104规约
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_2_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    104规约
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../drive_page/104%E4%B8%BB%E7%AB%99%E9%87%87%E9%9B%86/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    104主站采集
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../drive_page/104%E4%BB%8E%E7%AB%99%E8%BD%AC%E5%8F%91/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    104从站转发
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MQTT协议
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    MQTT协议
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3_1" id="__nav_2_3_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    通用MQTT
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    通用MQTT
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../drive_page/%E9%80%9A%E7%94%A8MQTT%E9%87%87%E9%9B%86/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    通用MQTT采集
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../drive_page/%E9%80%9A%E7%94%A8MQTT%E8%BD%AC%E5%8F%91/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    通用MQTT转发
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    关于文档
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    关于文档
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../about_page/about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    关于
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        告警配置
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="告警配置">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        查询
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        新增与编辑
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        恢复默认配置
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        批量删除
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pems" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PEMS告警
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="PEMS告警">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        查询
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        列表
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        确认告警
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        状态配置
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        物模型配置
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="物模型配置">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        查询
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        列表
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pems_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PEMS 系统点
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        分时电价
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="分时电价">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        电价配置
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        模板管理
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        统计来源
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_18" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        下发与同步
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_19" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        拓扑图维护
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="拓扑图维护">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        页面布局
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        挂载设备
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        调整拓扑
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_23" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        配置测点
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_24" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        架构校验与保存架构
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_25" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        诊断全部测点
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_26" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        策略配置
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="策略配置">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_27" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        同步策略
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_28" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        下发策略
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_29" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        策略变更提示
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_30" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        正在运行策略
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="_1">储能配置<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<p>储能配置用于设置储能站的告警规则、状态映射和物模型。本章介绍 <strong>告警配置</strong>、<strong>PEMS告警</strong>、<strong>状态配置</strong>、<strong>物模型配置</strong>、<strong>PEMS 系统点</strong>、<strong>分时电价</strong>、<strong>拓扑图维护</strong>，以及 <strong>策略配置</strong> 的入口。<strong>告警列表</strong> 的使用方法见 <a href="../6.%E5%82%A8%E8%83%BD%E7%9B%91%E6%8E%A7/">储能监控</a>，策略的详细配置方法见 <a href="../8.%E7%AD%96%E7%95%A5%E9%85%8D%E7%BD%AE/">策略配置</a>。</p>
+<h2 id="_2">告警配置<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>点击左侧菜单 <strong>储能配置</strong> → <strong>告警配置</strong>，为各类设备的物模型设置告警级别和事件类型。设备上报事件时，<a href="../6.%E5%82%A8%E8%83%BD%E7%9B%91%E6%8E%A7/">告警列表</a> 按这里的配置显示级别和类型。</p>
+<h3 id="_3">查询<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">筛选项</th>
+<th style="text-align: left;">说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>项目</strong></td>
+<td style="text-align: left;">进入页面时默认选中第一个项目</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>级别</strong></td>
+<td style="text-align: left;">普通、严重、事故</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>事件类型</strong></td>
+<td style="text-align: left;">状态事件、告警事件、故障事件、通讯事件、控制事件、保护事件</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>设备类型</strong></td>
+<td style="text-align: left;">设备的类型</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>物模型</strong>、<strong>关键字</strong></td>
+<td style="text-align: left;">输入关键字筛选</td>
+</tr>
+</tbody>
+</table>
+<p>修改筛选条件后会自动查询，点击 <strong>重置</strong> 可清空条件。</p>
+<h3 id="_4">新增与编辑<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
+<ol>
+<li>点击 <strong>新增</strong>，或点击 <strong>操作</strong> 列的 <strong>编辑</strong>；</li>
+<li>填写表单，点击 <strong>确认</strong>。</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">字段</th>
+<th style="text-align: left;">说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>项目</strong></td>
+<td style="text-align: left;">必选</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>设备类型</strong></td>
+<td style="text-align: left;">必选，默认为 无</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>物模型</strong></td>
+<td style="text-align: left;">必填，编辑时不可修改</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>级别</strong></td>
+<td style="text-align: left;">必选，普通、严重、事故</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>事件类型</strong></td>
+<td style="text-align: left;">必选</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>属性描述</strong></td>
+<td style="text-align: left;">选填，最多 255 个字符</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_5">恢复默认配置<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h3>
+<p>点击 <strong>恢复默认配置</strong>，勾选设备类型后点击 <strong>确认</strong>，平台会按所选设备类型恢复默认的告警规则。</p>
+<div class="admonition warning">
+<p class="admonition-title">注意</p>
+<p>恢复默认配置会覆盖当前项目中这些设备类型的自定义告警规则。</p>
+</div>
+<h3 id="_6">批量删除<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h3>
+<p>勾选多条配置后点击 <strong>批量删除</strong>，在弹出的提示中确认。</p>
+<div class="admonition info">
+<p class="admonition-title">提示</p>
+<p>新增、编辑、删除、恢复默认配置需要相应的功能权限。若按钮没有显示，请联系管理员开通。</p>
+</div>
+<h2 id="pems">PEMS告警<a class="headerlink" href="#pems" title="Permanent link">&para;</a></h2>
+<p>点击左侧菜单 <strong>储能配置</strong> → <strong>PEMS告警</strong>，查看网关侧 PEMS 装置产生的告警，并进行确认。</p>
+<p>与 <a href="../6.%E5%82%A8%E8%83%BD%E7%9B%91%E6%8E%A7/">告警列表</a> 的区别：PEMS告警 按网关和月份查询，只能确认、不能删除，并且区分 <strong>云端确认</strong> 和 <strong>本地确认</strong>。</p>
+<p><img alt="" class="img-fluid" src="../images/7-PEMS%E5%91%8A%E8%AD%A6.png" tag="1" /></p>
+<h3 id="_7">查询<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">筛选项</th>
+<th style="text-align: left;">说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>项目</strong></td>
+<td style="text-align: left;">选择项目后，自动选中该项目下的第一个网关</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>网关</strong></td>
+<td style="text-align: left;">必选</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>月份</strong></td>
+<td style="text-align: left;">必选，默认为当前月。告警按月保存，查询其他月份的告警时请切换月份</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>级别</strong>、<strong>事件类型</strong></td>
+<td style="text-align: left;">按级别和事件类型筛选</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>确认状态</strong></td>
+<td style="text-align: left;">云端确认、本地确认</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>测点型号</strong></td>
+<td style="text-align: left;">输入关键字筛选</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>起止时间</strong></td>
+<td style="text-align: left;">只能选择所选月份内的日期</td>
+</tr>
+</tbody>
+</table>
+<p>修改筛选条件后会自动查询，点击 <strong>重置</strong> 可清空条件。</p>
+<h3 id="_8">列表<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">列名</th>
+<th style="text-align: left;">说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>网关编号</strong>、<strong>物模型</strong></td>
+<td style="text-align: left;">告警来源的网关和测点</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>事件类型</strong>、<strong>级别</strong></td>
+<td style="text-align: left;">告警的类型和级别</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>事件值</strong></td>
+<td style="text-align: left;">触发（红色）或恢复（绿色）</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>告警值</strong>、<strong>告警限值</strong>、<strong>告警信息</strong></td>
+<td style="text-align: left;">触发告警时的数值、限值和说明</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>事件时间</strong></td>
+<td style="text-align: left;">告警发生的时间</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>确认类型</strong></td>
+<td style="text-align: left;">未确认（黄色）、云端确认（绿色）、本地确认（蓝色）</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>确认信息</strong></td>
+<td style="text-align: left;">确认人和确认时间；本地确认只显示确认时间</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>操作</strong></td>
+<td style="text-align: left;">确认</td>
+</tr>
+</tbody>
+</table>
+<p>列表显示已加载的告警，滚动到底部或点击 <strong>加载更多</strong> 可继续加载。</p>
+<h3 id="_9">确认告警<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h3>
+<p>未确认的告警可点击 <strong>确认</strong>；勾选多条告警后点击 <strong>批量确认</strong>。在弹出的提示中确认后，记录确认人和确认时间。</p>
+<div class="admonition warning">
+<p class="admonition-title">注意</p>
+<p>确认操作提交后不能撤销，批量操作前请核对已勾选的告警。</p>
+</div>
+<h2 id="_10">状态配置<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h2>
+<p>点击左侧菜单 <strong>储能配置</strong> → <strong>状态配置</strong>，可以把设备上报的状态数值转换为易于理解的名称。</p>
+<ol>
+<li>在 <strong>项目</strong> 下拉框中选择项目，点击 <strong>查询</strong>；</li>
+<li>点击 <strong>新增</strong>，填写 <strong>状态值</strong>、<strong>状态名称</strong> 和 <strong>说明</strong>，点击 <strong>确认</strong>。</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">字段</th>
+<th style="text-align: left;">说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>项目</strong></td>
+<td style="text-align: left;">必选</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>状态值</strong></td>
+<td style="text-align: left;">必填，设备上报的状态数值</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>状态名称</strong></td>
+<td style="text-align: left;">必填，该数值对应的状态名称</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>说明</strong></td>
+<td style="text-align: left;">选填，最多 255 个字符</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>编辑</strong>、<strong>删除</strong>：在 <strong>操作</strong> 列点击；</li>
+<li><strong>恢复默认配置</strong>：在弹出的提示中确认后，恢复当前项目的默认状态配置。</li>
+</ul>
+<div class="admonition warning">
+<p class="admonition-title">注意</p>
+<p>恢复默认配置对当前项目整体生效，会覆盖项目中的自定义状态配置。</p>
+</div>
+<div class="admonition info">
+<p class="admonition-title">提示</p>
+<p>新增、编辑、删除、恢复默认配置需要相应的功能权限。若按钮没有显示，请联系管理员开通。</p>
+</div>
+<h2 id="_11">物模型配置<a class="headerlink" href="#_11" title="Permanent link">&para;</a></h2>
+<p>点击左侧菜单 <strong>储能配置</strong> → <strong>物模型配置</strong>，查看平台统一的物模型属性，包括各设备类型测点的名称、单位、读写属性，以及是否为策略和拓扑图所必需。</p>
+<p><img alt="" class="img-fluid" src="../images/7-%E7%89%A9%E6%A8%A1%E5%9E%8B%E9%85%8D%E7%BD%AE.png" tag="1" /></p>
+<h3 id="_12">查询<a class="headerlink" href="#_12" title="Permanent link">&para;</a></h3>
+<p>筛选条件包括 <strong>设备类型</strong>、<strong>测点类型</strong>、<strong>读写属性</strong>、<strong>策略需求</strong>、<strong>拓扑类型</strong> 和 <strong>关键字</strong>，输入后自动查询。</p>
+<h3 id="_13">列表<a class="headerlink" href="#_13" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">列名</th>
+<th style="text-align: left;">说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>设备类型</strong>、<strong>测点类型</strong>、<strong>物模型</strong></td>
+<td style="text-align: left;">测点所属的设备类型、测点类型和物模型标识</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>中文描述</strong>、<strong>英文描述</strong></td>
+<td style="text-align: left;">测点名称的中英文说明</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>单位</strong>、<strong>读写属性</strong></td>
+<td style="text-align: left;">测点数值的单位，以及只读、读写、只写</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>策略需求</strong></td>
+<td style="text-align: left;">该测点是否为储能策略所需的测点</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>拓扑类型</strong></td>
+<td style="text-align: left;">该测点在拓扑图中的要求：必需、可选、预留</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>排序</strong>、<strong>备注</strong>、<strong>更新时间</strong></td>
+<td style="text-align: left;">测点的排序、备注和更新时间</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition info">
+<p class="admonition-title">提示</p>
+<p>物模型配置供所有用户查询，新增、编辑和删除仅超级管理员可用。点击 <strong>初始化版本</strong> 可以查看当前物模型的版本信息。</p>
+</div>
+<h2 id="pems_1">PEMS 系统点<a class="headerlink" href="#pems_1" title="Permanent link">&para;</a></h2>
+<p>在通道管理页面点击左侧菜单 <strong>工程配置</strong> → <strong>PEMS</strong>，可以管理当前网关的 PEMS 系统点。PEMS 系统点是 PEMS 计算产生的计算点，供储能策略、统计等功能使用。</p>
+<p>页面的筛选、列表、新增、批量修改、移动、导入导出等操作与 <a href="../5.3%E6%B5%8B%E7%82%B9%E7%AE%A1%E7%90%86/">测点管理</a> 基本相同，区别在于：</p>
+<ul>
+<li><strong>变量来源</strong> 固定为 系统点，不可修改；</li>
+<li><strong>采集功能码</strong> 固定显示为 计算点。</li>
+</ul>
+<div class="admonition info">
+<p class="admonition-title">提示</p>
+<p>本页面显示的是点击 <strong>组态</strong> 时所选网关的数据，需要切换网关时，请回到网关管理界面重新点击 <strong>组态</strong>。</p>
+</div>
+<h2 id="_14">分时电价<a class="headerlink" href="#_14" title="Permanent link">&para;</a></h2>
+<p>点击左侧菜单 <strong>项目管理</strong> → <strong>分时电价</strong>，配置储能站的电价，用于 <a href="../6.%E5%82%A8%E8%83%BD%E7%9B%91%E6%8E%A7/">收益查询</a> 的统计。</p>
+<p>在页面上方的 <strong>所属项目</strong> 和 <strong>网关</strong> 下拉框中选择要配置的项目和网关。页面分为 <strong>电价配置</strong>、<strong>模板管理</strong>、<strong>统计来源</strong> 三个标签页。</p>
+<div class="admonition info">
+<p class="admonition-title">提示</p>
+<p>在通道管理页面点击左侧菜单 <strong>工程配置</strong> → <strong>分时电价</strong>，可以直接配置当前网关的电价。</p>
+</div>
+<h3 id="_15">电价配置<a class="headerlink" href="#_15" title="Permanent link">&para;</a></h3>
+<p>电价分为 <strong>统一电价</strong>、<strong>按天电价</strong> 和 <strong>按月电价</strong> 三种类型，三者互斥，同一时间只有一种生效。修改电价只影响之后的统计，不会重算历史费用。</p>
+<p><img alt="" class="img-fluid" src="../images/7-%E7%94%B5%E4%BB%B7%E9%85%8D%E7%BD%AE.png" tag="1" /></p>
+<ul>
+<li><strong>统一电价</strong>：填写 <strong>统一电价</strong>，全天使用同一个电价；</li>
+<li><strong>按天电价</strong>：点击 <strong>日模板</strong> 选择一个日模板，每天按该模板的时段电价计费；</li>
+<li><strong>按月电价</strong>：为 12 个月分别选择日模板，12 个月全部配置后才能保存。</li>
+</ul>
+<p>修改后点击 <strong>保存配置</strong>。如果保存的类型与当前启用的类型不同，页面会提示切换电价配置类型，确认后新类型生效。</p>
+<div class="admonition info">
+<p class="admonition-title">提示</p>
+<p>页面出现 <strong>当前修改尚未保存</strong> 的提示时，请先点击 <strong>保存配置</strong>。切换项目、网关、电价类型或点击 <strong>刷新</strong>，都会丢弃未保存的修改。</p>
+</div>
+<h3 id="_16">模板管理<a class="headerlink" href="#_16" title="Permanent link">&para;</a></h3>
+<p><img alt="" class="img-fluid" src="../images/7-%E6%97%A5%E6%A8%A1%E6%9D%BF.png" tag="1" /></p>
+<p>日模板定义了一天 24 小时内各时段的电价：</p>
+<ol>
+<li>在 <strong>模板管理</strong> 标签页点击 <strong>新增</strong>；</li>
+<li>填写 <strong>模板名称</strong>；</li>
+<li>编辑时段，每个时段填写 <strong>时段名称</strong>、<strong>开始</strong>、<strong>结束</strong> 和 <strong>电价</strong>。点击 <strong>新增时段</strong> 可以把所选时段从中间拆分为两段，点击删除图标可以删除时段；</li>
+<li>点击 <strong>确认</strong>。</li>
+</ol>
+<div class="admonition info">
+<p class="admonition-title">提示</p>
+<p>时段的开始和结束时间以半小时为单位。各时段必须从 00:00 连续覆盖到 24:00，修改某一段的开始或结束时间时，相邻时段会自动对齐。模板最多 32 个。</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">注意</p>
+<p>已被电价配置使用的模板不能删除，需要先在电价配置中更换模板。</p>
+</div>
+<h3 id="_17">统计来源<a class="headerlink" href="#_17" title="Permanent link">&para;</a></h3>
+<p>统计来源用于指定收益统计所用的测点。在 <strong>统计来源</strong> 标签页点击 <strong>新增</strong>，选择 <strong>设备名称</strong> 和 <strong>测点名称</strong>，设置 <strong>方向</strong>（用电或发电）、<strong>统计类型</strong> 和 <strong>收益系数</strong>，点击 <strong>确认</strong>。</p>
+<div class="admonition info">
+<p class="admonition-title">提示</p>
+<p>工程中的设备或测点发生变化后，对应的统计来源会显示为 <strong>已失效</strong>。请点击 <strong>编辑</strong> 重新选择设备和测点，否则电价无法下发到网关。</p>
+</div>
+<h3 id="_18">下发与同步<a class="headerlink" href="#_18" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>下发</strong>：把云端的分时电价下发到网关，会覆盖网关中的电价配置。在弹出的提示框中确认后开始下发，下发期间请保持网关在线；</li>
+<li><strong>同步</strong>：从网关读取分时电价配置并同步到云端，会以网关的配置为准覆盖云端，云端未保存的修改会被丢弃；</li>
+<li><strong>刷新</strong>：重新读取云端的分时电价配置，未保存的修改会被丢弃。</li>
+</ul>
+<div class="admonition warning">
+<p class="admonition-title">注意</p>
+<p><strong>下发</strong> 和 <strong>同步</strong> 的方向相反，操作前请看清弹出的提示。</p>
+</div>
+<div class="admonition info">
+<p class="admonition-title">提示</p>
+<p>保存、下发、同步等操作需要相应的功能权限。若按钮没有显示，请联系管理员开通。</p>
+</div>
+<h2 id="_19">拓扑图维护<a class="headerlink" href="#_19" title="Permanent link">&para;</a></h2>
+<p>点击左侧菜单 <strong>项目管理</strong> → <strong>拓扑图维护</strong>，把网关采集到的设备按层级挂载成设备拓扑，并为每个设备绑定拓扑测点。策略依靠拓扑图识别储能站、储能柜，以及 PCS、BMS 等设备之间的从属关系，配置策略前需要先维护好拓扑图。</p>
+<div class="admonition info">
+<p class="admonition-title">提示</p>
+<p>在通道管理页面点击左侧菜单 <strong>工程配置</strong> → <strong>拓扑图配置</strong>，可以直接维护当前网关的拓扑图。</p>
+</div>
+<h3 id="_20">页面布局<a class="headerlink" href="#_20" title="Permanent link">&para;</a></h3>
+<p><img alt="" class="img-fluid" src="../images/7-%E6%8B%93%E6%89%91%E5%9B%BE%E7%BB%B4%E6%8A%A4.png" tag="1" /></p>
+<p>在页面上方选择 <strong>项目</strong> 和 <strong>网关</strong> 后，页面分为三栏：</p>
+<ul>
+<li><strong>未挂载设备</strong>（左栏）：列出还没有挂到拓扑图上的设备，可以搜索；</li>
+<li><strong>设备拓扑</strong>（中栏）：以树形显示设备的挂载关系，根节点固定为 PEMS 设备；</li>
+<li><strong>设备信息</strong> 和 <strong>测点配置</strong>（右栏）：点击拓扑图中的设备后，显示设备信息，并为它配置测点。</li>
+</ul>
+<p>在拓扑图上滚动鼠标滚轮可以缩放，按住鼠标左键拖动空白处可以平移。点击节点前的圆点，可以展开或收起它的下级设备。</p>
+<div class="admonition info">
+<p class="admonition-title">提示</p>
+<p>拓扑图中的设备类型、物模型和测点，需要先在 <a href="../5.2%E8%AE%BE%E5%A4%87%E7%AE%A1%E7%90%86/">设备管理</a> 和 <a href="../5.3%E6%B5%8B%E7%82%B9%E7%AE%A1%E7%90%86/">测点管理</a> 中配置好。</p>
+</div>
+<h3 id="_21">挂载设备<a class="headerlink" href="#_21" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>拖拽挂载</strong>：从 <strong>未挂载设备</strong> 中按住一个设备，拖到拓扑图的某个节点上松开，即可把它挂载为该节点的下级设备。拓扑图为空时，把 PEMS 设备拖到画布的空白处，作为根节点；</li>
+<li><strong>通过弹窗挂载</strong>：直接点击 <strong>未挂载设备</strong> 中的设备，在弹出的窗口中选择 <strong>上级节点</strong>，填写 <strong>别名</strong>，点击 <strong>确认</strong>。</li>
+</ul>
+<div class="admonition info">
+<p class="admonition-title">提示</p>
+<p>一台设备只能挂载在一个位置。根节点必须是 PEMS 设备，不能移动或删除。</p>
+</div>
+<h3 id="_22">调整拓扑<a class="headerlink" href="#_22" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>更换上级</strong>：在拓扑图上按住一个设备节点，拖到另一个节点上松开，该设备连同它的所有下级设备一起移动到目标节点下；</li>
+<li><strong>修改别名</strong>：点击设备节点，在右栏的 <strong>别名</strong> 中修改；</li>
+<li><strong>删除设备</strong>：点击设备节点，点击右栏的 <strong>删除</strong>，在弹出的提示中确认。有下级设备时，可以选择把下级设备移到根节点下，或者一并删除。</li>
+</ul>
+<h3 id="_23">配置测点<a class="headerlink" href="#_23" title="Permanent link">&para;</a></h3>
+<p>点击拓扑图中的设备，右栏的 <strong>测点配置</strong> 面板列出该设备的拓扑标识，分为 <strong>必须点</strong>、<strong>可选点</strong> 和 <strong>预留点</strong> 三组：</p>
+<ul>
+<li>勾选标识前的复选框，自动绑定设备内同物模型的测点。没有可以自动绑定的测点时，点击 <strong>绑定测点</strong> 手动选择；</li>
+<li>已绑定的标识可以点击 <strong>解绑</strong>；</li>
+<li><strong>自动匹配</strong>：为当前设备自动绑定所有能够匹配的测点；</li>
+<li><strong>校验</strong>：检查当前设备的测点配置，结果显示在面板中。</li>
+</ul>
+<div class="admonition info">
+<p class="admonition-title">提示</p>
+<p>必须点没有绑定时显示为黄色，并在拓扑图的节点上标出“缺 N 点”。这不影响架构的保存，但策略可能无法正确识别设备，建议全部绑定。</p>
+</div>
+<h3 id="_24">架构校验与保存架构<a class="headerlink" href="#_24" title="Permanent link">&para;</a></h3>
+<p>挂载、移动、删除设备，以及修改新挂载设备的别名，都只是暂存在页面上，拓扑图上方会显示 <strong>架构未保存</strong>：</p>
+<ol>
+<li>点击 <strong>架构校验</strong>，检查拓扑结构，页面会显示校验结果和需要修正的问题；</li>
+<li>校验通过后，点击 <strong>保存架构</strong>，拓扑入库并自动提交。</li>
+</ol>
+<div class="admonition warning">
+<p class="admonition-title">注意</p>
+<p>页面显示 <strong>架构未保存</strong> 时，刷新页面或切换网关会丢失未保存的修改。测点的绑定和解绑是立即生效的，不需要保存架构。</p>
+</div>
+<h3 id="_25">诊断全部测点<a class="headerlink" href="#_25" title="Permanent link">&para;</a></h3>
+<p>点击 <strong>诊断全部测点</strong>，可以一次检查网关下所有设备的测点绑定情况，列表中标出存在问题的设备和具体问题。</p>
+<div class="admonition info">
+<p class="admonition-title">提示</p>
+<p>架构校验、保存架构、自动匹配、删除设备、绑定测点等操作需要相应的功能权限。若按钮没有显示，请联系管理员开通。</p>
+</div>
+<h2 id="_26">策略配置<a class="headerlink" href="#_26" title="Permanent link">&para;</a></h2>
+<p>点击左侧菜单 <strong>工程配置</strong> → <strong>策略配置</strong>，进入策略配置界面；也可以点击 <strong>项目管理</strong> → <strong>策略列表</strong>，在 <strong>所属网关</strong> 下拉框中选择需要配置策略的网关。</p>
+<p><img alt="" class="img-fluid" src="../images/%E7%AD%96%E7%95%A5%E7%95%8C%E9%9D%A2.png" tag="1" /></p>
+<p>策略的新增和修改方法详见 <a href="../8.%E7%AD%96%E7%95%A5%E9%85%8D%E7%BD%AE/">策略配置</a>。下面介绍策略配置界面上几个按钮的作用。</p>
+<h3 id="_27">同步策略<a class="headerlink" href="#_27" title="Permanent link">&para;</a></h3>
+<p>点击 <strong>同步策略</strong>，在弹出的提示中确认，即可把网关正在运行的策略同步到云端。<font color=red>同步会覆盖云平台的策略内容</font>。</p>
+<h3 id="_28">下发策略<a class="headerlink" href="#_28" title="Permanent link">&para;</a></h3>
+<p>在云端新增或修改策略后，点击 <strong>下发策略</strong>，在弹出的提示中确认，即可把云平台的策略下发到网关运行。<font color=red>下发会覆盖网关中运行的策略内容</font>。</p>
+<div class="admonition info">
+<p class="admonition-title">提示</p>
+<p>新增或修改策略只是保存到云端，需要点击 <strong>下发策略</strong> 后才会在网关上生效。下发和同步都需要网关在线。</p>
+</div>
+<h3 id="_29">策略变更提示<a class="headerlink" href="#_29" title="Permanent link">&para;</a></h3>
+<p><img alt="" class="img-fluid" src="../images/%E7%AD%96%E7%95%A5%E4%BF%AE%E6%94%B9%E6%8F%90%E7%A4%BA.png" tag="2" /></p>
+<p>当云平台的策略和网关正在运行的策略不一致时，例如云端修改后还没有下发，进入策略配置界面会弹出提示。请根据实际情况选择 <strong>下发策略</strong> 或 <strong>同步策略</strong>，提示本身不会自动处理。</p>
+<h3 id="_30">正在运行策略<a class="headerlink" href="#_30" title="Permanent link">&para;</a></h3>
+<p><strong>正在运行</strong> 列由网关实时上报，表示网关当前是否正在执行该策略，取值为 <strong>是</strong>、<strong>否</strong> 或 <strong>未上报</strong>。同一时刻只会有一条策略显示为"是"。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["content.code.copy", {"tabs": false}, "navigation.tabs", "navigation.top", "search.suggest", "search.highlight"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="../../js/print-site.js"></script>
+      
+        <script src="../../assets/js/jquery-3.2.1.min.js"></script>
+      
+        <script src="../../assets/js/simpleLightbox.min.js"></script>
+      
+        <script src="../../assets/js/jquery-editable-select.js"></script>
+      
+        <script src="../../assets/js/custom.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
+      
+        <script src="../../assets/js/mermaid-init.js"></script>
+      
+    
+  </body>
+</html>
