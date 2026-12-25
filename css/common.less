@@ -1,0 +1,990 @@
+* {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(132, 161, 180, 0.42) transparent;
+}
+
+*::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+}
+
+*::-webkit-scrollbar-track {
+    border-radius: 8px;
+    background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+    min-height: 36px;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    background: rgba(132, 161, 180, 0.42);
+    background-clip: padding-box;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+    background: rgba(132, 161, 180, 0.68);
+    background-clip: padding-box;
+}
+
+*::-webkit-scrollbar-button,
+*::-webkit-scrollbar-button:single-button,
+*::-webkit-scrollbar-button:start:decrement,
+*::-webkit-scrollbar-button:end:increment {
+    display: none;
+    width: 0;
+    height: 0;
+    background: transparent;
+}
+
+*::-webkit-scrollbar-corner {
+    background: transparent;
+}
+
+.innerContainer::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+}
+
+.innerContainer::-webkit-scrollbar-thumb {
+    border-radius: 8px;
+}
+
+.innerbox {
+    overflow: auto;
+}
+
+.innerbox::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+}
+
+.innerbox::-webkit-scrollbar-thumb {
+    border-radius: 8px;
+}
+
+.hiddenScroll {
+    overflow-y: auto;
+}
+
+.hiddenScroll::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+}
+
+.hiddenScroll::-webkit-scrollbar-track {
+    border-radius: 8px;
+    background: transparent;
+}
+
+.hiddenScroll::-webkit-scrollbar-thumb {
+    border: 2px solid transparent;
+    border-radius: 8px;
+    background: rgba(132, 161, 180, 0.42);
+    background-clip: padding-box;
+}
+
+.hiddenScroll::-webkit-scrollbar-thumb:hover {
+    background: rgba(132, 161, 180, 0.68);
+    background-clip: padding-box;
+}
+
+.hiddenScroll::-webkit-scrollbar-button,
+.hiddenScroll::-webkit-scrollbar-button:single-button,
+.hiddenScroll::-webkit-scrollbar-button:start:decrement,
+.hiddenScroll::-webkit-scrollbar-button:end:increment {
+    display: none;
+    width: 0;
+    height: 0;
+    background: transparent;
+}
+
+.ant-select-tree-dropdown .ant-select-dropdown-search .ant-select-search__field {
+    background: transparent !important;
+}
+
+.ant-input,
+.ant-input-number,
+.ant-calendar-picker-input,
+.ant-select-selection {
+    border-color: rgba(159, 224, 255, 0.75) !important;
+    background: rgba(5, 23, 52, 0.78) !important;
+    color: #eaffff !important;
+}
+
+.ant-input::placeholder,
+.ant-select-selection__placeholder,
+.ant-select-search__field__placeholder,
+.ant-select-selection-placeholder {
+    color: rgba(234, 255, 255, 0.62) !important;
+    opacity: 1 !important;
+}
+
+.ant-input:hover,
+.ant-input:focus,
+.ant-input-number:hover,
+.ant-input-number-focused,
+.ant-select-focused .ant-select-selection,
+.ant-select-selection:hover,
+.ant-calendar-picker:hover .ant-calendar-picker-input {
+    border-color: #16f5e6 !important;
+    box-shadow: 0 0 10px rgba(22, 245, 230, 0.16) !important;
+}
+
+.ant-select-arrow,
+.ant-select-selection__clear,
+.ant-input-clear-icon,
+.ant-calendar-picker-icon,
+.ant-calendar-picker-clear {
+    color: rgba(234, 255, 255, 0.82) !important;
+    background: transparent !important;
+}
+
+.ant-select-selection-selected-value,
+.ant-select-selection__rendered,
+.ant-calendar-range-picker-input,
+.ant-calendar-range-picker-separator {
+    color: #eaffff !important;
+}
+
+.ant-select-dropdown,
+.ant-select-tree-dropdown,
+.ant-calendar-picker-container .ant-calendar,
+.ant-calendar-picker-container .ant-calendar-range {
+    overflow: hidden;
+    border: 1px solid rgba(54, 174, 214, 0.78) !important;
+    border-radius: 6px !important;
+    background: #071934 !important;
+    color: #eaffff !important;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.42), inset 0 0 18px rgba(0, 205, 255, 0.08) !important;
+}
+
+.ant-select-dropdown-menu,
+.ant-select-tree,
+.ant-calendar-panel,
+.ant-calendar-date-panel,
+.ant-calendar-input-wrap,
+.ant-calendar-header,
+.ant-calendar-footer,
+.ant-calendar-range .ant-calendar-input,
+.ant-calendar-range .ant-calendar-time-picker-inner {
+    border-color: rgba(89, 171, 209, 0.28) !important;
+    background: #071934 !important;
+    color: #eaffff !important;
+}
+
+.ant-select-dropdown-menu-item,
+.ant-select-tree li .ant-select-tree-node-content-wrapper {
+    color: #eaffff !important;
+    background: transparent !important;
+}
+
+.ant-select-dropdown-menu-item:hover,
+.ant-select-dropdown-menu-item-active,
+.ant-select-tree li .ant-select-tree-node-content-wrapper:hover {
+    background: rgba(22, 245, 230, 0.14) !important;
+    color: #ffffff !important;
+}
+
+.ant-select-dropdown-menu-item-selected,
+.ant-select-dropdown-menu-item-selected:hover,
+.ant-select-tree li .ant-select-tree-node-content-wrapper.ant-select-tree-node-selected {
+    background: linear-gradient(90deg, #18d9d1, #127fa0) !important;
+    color: #04152e !important;
+    font-weight: 700 !important;
+}
+
+.ant-calendar-header a,
+.ant-calendar-header .ant-calendar-century-select,
+.ant-calendar-header .ant-calendar-decade-select,
+.ant-calendar-header .ant-calendar-year-select,
+.ant-calendar-header .ant-calendar-month-select,
+.ant-calendar-column-header,
+.ant-calendar-time-picker-select li,
+.ant-calendar-footer a {
+    color: #dff !important;
+}
+
+.ant-calendar-header a:hover,
+.ant-calendar-footer a:hover {
+    color: #16f5e6 !important;
+}
+
+.ant-calendar-date {
+    color: #eaffff !important;
+    background: transparent !important;
+}
+
+.ant-calendar-date:hover,
+.ant-calendar-selected-date .ant-calendar-date,
+.ant-calendar-selected-day .ant-calendar-date,
+.ant-calendar-range-start .ant-calendar-date,
+.ant-calendar-range-end .ant-calendar-date {
+    background: #18d9d1 !important;
+    color: #04152e !important;
+    font-weight: 800 !important;
+}
+
+.ant-calendar-today .ant-calendar-date {
+    border-color: #16f5e6 !important;
+    color: #16f5e6 !important;
+}
+
+.ant-calendar-today.ant-calendar-selected-day .ant-calendar-date,
+.ant-calendar-today.ant-calendar-range-start .ant-calendar-date,
+.ant-calendar-today.ant-calendar-range-end .ant-calendar-date {
+    color: #04152e !important;
+}
+
+.ant-calendar-in-range-cell::before,
+.ant-calendar-range .ant-calendar-in-range-cell::before {
+    background: rgba(22, 245, 230, 0.16) !important;
+}
+
+.ant-calendar-last-month-cell .ant-calendar-date,
+.ant-calendar-next-month-btn-day .ant-calendar-date,
+.ant-calendar-disabled-cell .ant-calendar-date,
+.ant-calendar-disabled-cell .ant-calendar-date:hover {
+    background: rgba(255, 255, 255, 0.04) !important;
+    color: rgba(234, 255, 255, 0.28) !important;
+}
+
+.ant-calendar-time-picker,
+.ant-calendar-time-picker-panel,
+.ant-calendar-time-picker-select {
+    background: #071934 !important;
+    color: #eaffff !important;
+}
+
+.ant-calendar-time-picker-select li:hover,
+.ant-calendar-time-picker-select li:focus,
+.ant-calendar-time-picker-select li.ant-calendar-time-picker-select-option-selected {
+    background: rgba(22, 245, 230, 0.16) !important;
+    color: #16f5e6 !important;
+}
+
+.ant-calendar-ok-btn,
+.ant-calendar-today-btn,
+.ant-calendar-footer-btn .ant-btn-primary {
+    border-color: #16f5e6 !important;
+    background: #16f5e6 !important;
+    color: #04152e !important;
+    font-weight: 700 !important;
+}
+
+.ant-calendar-footer-btn .ant-btn,
+.ant-calendar-time-picker-btn,
+.ant-calendar-clear-btn {
+    border-color: rgba(159, 224, 255, 0.75) !important;
+    background: rgba(5, 23, 52, 0.78) !important;
+    color: #16f5e6 !important;
+}
+
+.ant-calendar-footer-btn .ant-btn:hover,
+.ant-calendar-time-picker-btn:hover,
+.ant-calendar-clear-btn:hover {
+    border-color: #16f5e6 !important;
+    background: rgba(22, 245, 230, 0.14) !important;
+    color: #ffffff !important;
+}
+
+.ant-calendar-input,
+.ant-calendar-time-picker-input,
+.ant-select-dropdown-search .ant-select-search__field,
+.ant-select-tree-dropdown .ant-select-search__field,
+.ant-select-tree-dropdown .ant-select-dropdown-search .ant-select-search__field {
+    border-color: rgba(159, 224, 255, 0.65) !important;
+    background: rgba(5, 23, 52, 0.78) !important;
+    color: #eaffff !important;
+}
+
+.ant-select-dropdown-search,
+.ant-select-tree-dropdown .ant-select-dropdown-search {
+    padding: 6px !important;
+    background: #071934 !important;
+}
+
+.ant-select-dropdown-search .ant-select-search__field,
+.ant-select-tree-dropdown .ant-select-dropdown-search .ant-select-search__field {
+    height: 30px !important;
+    border: 1px solid rgba(159, 224, 255, 0.45) !important;
+    border-radius: 4px !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.ant-select-dropdown-search .ant-select-search__field:hover,
+.ant-select-dropdown-search .ant-select-search__field:focus,
+.ant-select-tree-dropdown .ant-select-dropdown-search .ant-select-search__field:hover,
+.ant-select-tree-dropdown .ant-select-dropdown-search .ant-select-search__field:focus {
+    border-color: #16f5e6 !important;
+    box-shadow: 0 0 8px rgba(22, 245, 230, 0.16) !important;
+}
+
+.ant-calendar-input::placeholder,
+.ant-calendar-time-picker-input::placeholder,
+.ant-select-dropdown-search .ant-select-search__field::placeholder,
+.ant-select-tree-dropdown .ant-select-search__field::placeholder {
+    color: rgba(234, 255, 255, 0.58) !important;
+}
+
+.ant-input-number-handler-wrap {
+    border-left-color: rgba(159, 224, 255, 0.28) !important;
+    background: rgba(7, 25, 52, 0.96) !important;
+}
+
+.ant-input-number-handler {
+    border-color: rgba(159, 224, 255, 0.28) !important;
+    color: rgba(234, 255, 255, 0.72) !important;
+}
+
+.ant-input-number-handler:hover .ant-input-number-handler-up-inner,
+.ant-input-number-handler:hover .ant-input-number-handler-down-inner,
+.ant-input-number-handler-up-inner,
+.ant-input-number-handler-down-inner {
+    color: #16f5e6 !important;
+}
+
+.ant-select-tree-checkbox-inner,
+.ant-checkbox-inner,
+.ant-radio-inner {
+    border-color: rgba(159, 224, 255, 0.75) !important;
+    background: rgba(5, 23, 52, 0.78) !important;
+}
+
+.ant-select-tree-checkbox-checked .ant-select-tree-checkbox-inner,
+.ant-checkbox-checked .ant-checkbox-inner,
+.ant-radio-checked .ant-radio-inner {
+    border-color: #16f5e6 !important;
+    background: rgba(5, 23, 52, 0.95) !important;
+    box-shadow: 0 0 10px rgba(22, 245, 230, 0.28) !important;
+}
+
+.ant-radio-inner {
+    width: 16px !important;
+    height: 16px !important;
+    border-width: 1px !important;
+}
+
+.ant-radio-inner::after {
+    top: 3px !important;
+    left: 3px !important;
+    width: 8px !important;
+    height: 8px !important;
+    background: #16f5e6 !important;
+    box-shadow: 0 0 8px rgba(22, 245, 230, 0.8) !important;
+}
+
+.ant-radio-wrapper {
+    color: #eaffff !important;
+}
+
+.ant-radio-wrapper:hover,
+.ant-radio-wrapper-checked {
+    color: #16f5e6 !important;
+}
+
+.ant-radio-wrapper:hover .ant-radio-inner,
+.ant-radio:hover .ant-radio-inner,
+.ant-radio-input:focus + .ant-radio-inner {
+    border-color: #16f5e6 !important;
+    box-shadow: 0 0 8px rgba(22, 245, 230, 0.22) !important;
+}
+
+.ant-select-tree-checkbox-inner::after,
+.ant-checkbox-inner::after {
+    border-color: #04152e !important;
+}
+
+.ant-select-tree-switcher,
+.ant-select-tree-switcher-icon,
+.ant-select-tree-iconEle,
+.ant-select-tree-title {
+    color: #eaffff !important;
+}
+
+.ant-calendar .ant-calendar-prev-century-btn,
+.ant-calendar .ant-calendar-next-century-btn,
+.ant-calendar .ant-calendar-prev-decade-btn,
+.ant-calendar .ant-calendar-next-decade-btn,
+.ant-calendar .ant-calendar-prev-month-btn,
+.ant-calendar .ant-calendar-next-month-btn,
+.ant-calendar .ant-calendar-prev-year-btn,
+.ant-calendar .ant-calendar-next-year-btn {
+    color: rgba(234, 255, 255, 0.72) !important;
+}
+
+.ant-calendar .ant-calendar-prev-century-btn:hover,
+.ant-calendar .ant-calendar-next-century-btn:hover,
+.ant-calendar .ant-calendar-prev-decade-btn:hover,
+.ant-calendar .ant-calendar-next-decade-btn:hover,
+.ant-calendar .ant-calendar-prev-month-btn:hover,
+.ant-calendar .ant-calendar-next-month-btn:hover,
+.ant-calendar .ant-calendar-prev-year-btn:hover,
+.ant-calendar .ant-calendar-next-year-btn:hover {
+    color: #16f5e6 !important;
+}
+
+.ant-calendar-month-panel,
+.ant-calendar-year-panel,
+.ant-calendar-decade-panel,
+.ant-calendar-month-panel-header,
+.ant-calendar-year-panel-header,
+.ant-calendar-decade-panel-header,
+.ant-calendar-month-panel-body,
+.ant-calendar-year-panel-body,
+.ant-calendar-decade-panel-body {
+    border-color: rgba(89, 171, 209, 0.28) !important;
+    background: #071934 !important;
+    color: #eaffff !important;
+}
+
+.ant-calendar-month-panel-cell .ant-calendar-month-panel-month,
+.ant-calendar-year-panel-cell .ant-calendar-year-panel-year,
+.ant-calendar-decade-panel-cell .ant-calendar-decade-panel-decade {
+    color: #eaffff !important;
+}
+
+.ant-calendar-month-panel-cell .ant-calendar-month-panel-month:hover,
+.ant-calendar-year-panel-cell .ant-calendar-year-panel-year:hover,
+.ant-calendar-decade-panel-cell .ant-calendar-decade-panel-decade:hover,
+.ant-calendar-month-panel-selected-cell .ant-calendar-month-panel-month,
+.ant-calendar-year-panel-selected-cell .ant-calendar-year-panel-year,
+.ant-calendar-decade-panel-selected-cell .ant-calendar-decade-panel-decade {
+    background: #18d9d1 !important;
+    color: #04152e !important;
+    font-weight: 800 !important;
+}
+
+.ant-calendar-month-panel-header a,
+.ant-calendar-year-panel-header a,
+.ant-calendar-decade-panel-header a {
+    color: #dff !important;
+}
+
+.ant-calendar-month-panel-header a:hover,
+.ant-calendar-year-panel-header a:hover,
+.ant-calendar-decade-panel-header a:hover {
+    color: #16f5e6 !important;
+}
+
+.ant-modal-content {
+    overflow: hidden;
+    border: 1px solid rgba(54, 174, 214, 0.78) !important;
+    border-radius: 6px !important;
+    background: #071934 !important;
+    color: #eaffff !important;
+    box-shadow: 0 16px 42px rgba(0, 0, 0, 0.5), inset 0 0 18px rgba(0, 205, 255, 0.08) !important;
+}
+
+.ant-modal-header {
+    border-bottom: 1px solid rgba(89, 171, 209, 0.32) !important;
+    background: #0e2944 !important;
+}
+
+.ant-modal-title {
+    color: #eaffff !important;
+    font-weight: 700 !important;
+}
+
+.ant-modal-close,
+.ant-modal-close-x,
+.ant-modal-close-icon {
+    color: rgba(234, 255, 255, 0.82) !important;
+}
+
+.ant-modal-close:hover,
+.ant-modal-close:hover .ant-modal-close-icon {
+    color: #16f5e6 !important;
+}
+
+.ant-modal-body {
+    background: #071934 !important;
+    color: #eaffff !important;
+}
+
+.ant-modal-footer {
+    border-top: 1px solid rgba(89, 171, 209, 0.32) !important;
+    background: #071934 !important;
+}
+
+.ant-modal .ant-form-item-label > label,
+.ant-modal .ant-form-item,
+.ant-modal .ant-form,
+.ant-modal .ant-radio-wrapper,
+.ant-modal .ant-checkbox-wrapper {
+    color: #eaffff !important;
+}
+
+.ant-modal .ant-form-item-required::before {
+    color: #ff4d4f !important;
+}
+
+.ant-modal .ant-btn {
+    border-color: rgba(159, 224, 255, 0.75) !important;
+    background: rgba(5, 23, 52, 0.78) !important;
+    color: #eaffff !important;
+    font-weight: 700 !important;
+}
+
+.ant-modal .ant-btn:hover {
+    border-color: #16f5e6 !important;
+    color: #16f5e6 !important;
+    background: rgba(22, 245, 230, 0.12) !important;
+}
+
+.ant-modal .ant-btn-primary {
+    border-color: #16f5e6 !important;
+    background: #16f5e6 !important;
+    color: #04152e !important;
+}
+
+.ant-modal .ant-btn-primary:hover {
+    border-color: #39fff4 !important;
+    background: #39fff4 !important;
+    color: #04152e !important;
+}
+
+.ant-modal .ant-input,
+.ant-modal .ant-input-number,
+.ant-modal .ant-select-selection,
+.ant-modal .ant-cascader-picker {
+    background: rgba(15, 44, 74, 0.92) !important;
+}
+
+.ant-input,
+.ant-input-affix-wrapper,
+.ant-input-number,
+.ant-select-selection,
+.ant-cascader-picker,
+.ant-calendar-picker,
+textarea.ant-input {
+    border-color: rgba(159, 224, 255, 0.75) !important;
+    background: rgba(5, 23, 52, 0.78) !important;
+    color: #eaffff !important;
+}
+
+.ant-input-affix-wrapper:hover .ant-input:not(.ant-input-disabled),
+.ant-cascader-picker:focus .ant-cascader-input,
+.ant-cascader-picker:hover .ant-cascader-input,
+textarea.ant-input:hover,
+textarea.ant-input:focus {
+    border-color: #16f5e6 !important;
+    box-shadow: 0 0 10px rgba(22, 245, 230, 0.16) !important;
+}
+
+.ant-cascader-picker-label,
+.ant-cascader-picker-arrow {
+    color: #eaffff !important;
+}
+
+.ant-cascader-menus,
+.ant-cascader-menu {
+    border-color: rgba(54, 174, 214, 0.78) !important;
+    background: #071934 !important;
+    color: #eaffff !important;
+}
+
+.ant-cascader-menus {
+    overflow: hidden;
+    border-radius: 6px !important;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.42), inset 0 0 18px rgba(0, 205, 255, 0.08) !important;
+}
+
+.ant-cascader-menu {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(132, 161, 180, 0.58) rgba(8, 24, 52, 0.88);
+}
+
+.ant-cascader-menu::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+}
+
+.ant-cascader-menu::-webkit-scrollbar-track {
+    border-radius: 8px;
+    background: rgba(8, 24, 52, 0.88);
+}
+
+.ant-cascader-menu::-webkit-scrollbar-thumb {
+    border: 2px solid rgba(8, 24, 52, 0.88);
+    border-radius: 8px;
+    background: rgba(132, 161, 180, 0.58);
+    background-clip: padding-box;
+}
+
+.ant-cascader-menu-item {
+    color: #eaffff !important;
+    background: transparent !important;
+}
+
+.ant-cascader-menu-item:hover,
+.ant-cascader-menu-item-active,
+.ant-cascader-menu-item-expand {
+    background: rgba(22, 245, 230, 0.14) !important;
+    color: #ffffff !important;
+}
+
+.ant-cascader-menu-item-active:not(.ant-cascader-menu-item-disabled),
+.ant-cascader-menu-item-active:not(.ant-cascader-menu-item-disabled):hover {
+    background: linear-gradient(90deg, #18d9d1, #127fa0) !important;
+    color: #04152e !important;
+    font-weight: 700 !important;
+}
+
+.ant-cascader-menu-item-expand-icon,
+.ant-cascader-menu-item-loading-icon {
+    color: rgba(234, 255, 255, 0.78) !important;
+}
+
+.ant-upload.ant-upload-select-picture-card {
+    border-color: rgba(159, 224, 255, 0.75) !important;
+    background: rgba(5, 23, 52, 0.78) !important;
+    color: #eaffff !important;
+}
+
+.ant-upload.ant-upload-select-picture-card:hover {
+    border-color: #16f5e6 !important;
+    background: rgba(22, 245, 230, 0.1) !important;
+}
+
+.ant-upload,
+.ant-upload-list,
+.ant-upload-list-item,
+.ant-upload-list-item-info,
+.ant-upload-list-item-name,
+.ant-upload-hint,
+.ant-upload-text {
+    color: #eaffff !important;
+}
+
+.ant-upload.ant-upload-select-picture-card .anticon {
+    color: rgba(234, 255, 255, 0.86) !important;
+}
+
+.ant-upload.ant-upload-select-picture-card:hover .anticon {
+    color: #16f5e6 !important;
+}
+
+.ant-select-dropdown-menu,
+.ant-select-tree-dropdown .ant-select-tree,
+.ant-select-tree-dropdown .ant-select-tree-dropdown-content,
+.ant-select-tree-dropdown .ant-select-tree-dropdown-content .ant-select-tree {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(132, 161, 180, 0.58) rgba(8, 24, 52, 0.88);
+}
+
+.ant-select-dropdown-menu::-webkit-scrollbar,
+.ant-select-tree-dropdown .ant-select-tree::-webkit-scrollbar,
+.ant-select-tree-dropdown .ant-select-tree-dropdown-content::-webkit-scrollbar,
+.ant-select-tree-dropdown .ant-select-tree-dropdown-content .ant-select-tree::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+}
+
+.ant-select-dropdown-menu::-webkit-scrollbar-track,
+.ant-select-tree-dropdown .ant-select-tree::-webkit-scrollbar-track,
+.ant-select-tree-dropdown .ant-select-tree-dropdown-content::-webkit-scrollbar-track,
+.ant-select-tree-dropdown .ant-select-tree-dropdown-content .ant-select-tree::-webkit-scrollbar-track {
+    border-radius: 8px;
+    background: rgba(8, 24, 52, 0.88);
+}
+
+.ant-select-dropdown-menu::-webkit-scrollbar-thumb,
+.ant-select-tree-dropdown .ant-select-tree::-webkit-scrollbar-thumb,
+.ant-select-tree-dropdown .ant-select-tree-dropdown-content::-webkit-scrollbar-thumb,
+.ant-select-tree-dropdown .ant-select-tree-dropdown-content .ant-select-tree::-webkit-scrollbar-thumb {
+    border: 2px solid rgba(8, 24, 52, 0.88);
+    border-radius: 8px;
+    background: rgba(132, 161, 180, 0.58);
+    background-clip: padding-box;
+}
+
+.ant-select-dropdown-menu::-webkit-scrollbar-button,
+.ant-select-tree-dropdown .ant-select-tree::-webkit-scrollbar-button,
+.ant-select-tree-dropdown .ant-select-tree-dropdown-content::-webkit-scrollbar-button,
+.ant-select-tree-dropdown .ant-select-tree-dropdown-content .ant-select-tree::-webkit-scrollbar-button {
+    display: none;
+    width: 0;
+    height: 0;
+}
+
+.vxe-table--render-default .vxe-header--gutter,
+.vxe-table--render-default .vxe-body--gutter,
+.vxe-table--render-default .vxe-footer--gutter,
+.vxe-table--render-default .vxe-table--header-wrapper,
+.vxe-table--render-default .vxe-table--body-wrapper,
+.vxe-table--render-default .vxe-table--footer-wrapper {
+    background-color: transparent !important;
+}
+
+.vxe-table--render-default,
+.vxe-table--render-default .vxe-table--main-wrapper,
+.vxe-table--render-default .vxe-table--body,
+.vxe-table--render-default .vxe-table--empty-block,
+.vxe-table--render-default .vxe-table--empty-placeholder,
+.vxe-table--render-default .vxe-table--empty-content,
+.vxe-table--render-default .vxe-table--fixed-left-wrapper,
+.vxe-table--render-default .vxe-table--fixed-right-wrapper,
+.vxe-table--render-default .vxe-table--fixed-left-wrapper .vxe-table--body-wrapper,
+.vxe-table--render-default .vxe-table--fixed-right-wrapper .vxe-table--body-wrapper {
+    background-color: transparent !important;
+}
+
+.vxe-table--render-default .vxe-table--body-wrapper,
+.vxe-table--render-default .vxe-table--body-wrapper table,
+.vxe-table--render-default .vxe-table--body-wrapper tbody,
+.vxe-table--render-default .vxe-body--row,
+.vxe-table--render-default .vxe-body--row td,
+.vxe-table--render-default .vxe-body--column,
+.vxe-table--render-default .vxe-body--column .vxe-cell,
+.vxe-table--render-default .vxe-table--fixed-left-wrapper .vxe-body--row,
+.vxe-table--render-default .vxe-table--fixed-right-wrapper .vxe-body--row,
+.vxe-table--render-default .vxe-table--fixed-left-wrapper .vxe-body--column,
+.vxe-table--render-default .vxe-table--fixed-right-wrapper .vxe-body--column {
+    background-color: rgba(8, 24, 52, 0.96) !important;
+}
+
+.vxe-table--render-default .vxe-table--empty-block,
+.vxe-table--render-default .vxe-table--empty-placeholder {
+    background-color: rgba(8, 24, 52, 0.96) !important;
+}
+
+.vxe-table--render-default .vxe-table--empty-content {
+    color: rgba(255, 255, 255, 0.88) !important;
+}
+
+.vxe-table--render-default.is--loading,
+.vxe-table--render-default.is--loading .vxe-table--main-wrapper,
+.vxe-table--render-default.is--loading .vxe-table--body-wrapper,
+.vxe-table--render-default.is--loading .vxe-table--body-wrapper table,
+.vxe-table--render-default.is--loading .vxe-table--body-wrapper tbody,
+.vxe-table--render-default.is--loading .vxe-table--empty-block,
+.vxe-table--render-default.is--loading .vxe-table--empty-placeholder {
+    background-color: rgba(8, 24, 52, 0.96) !important;
+}
+
+.vxe-table--render-default .vxe-table--loading.vxe-loading,
+.vxe-table--render-default .vxe-table--loading .vxe-loading--chunk,
+.vxe-table--render-default .vxe-table--loading .vxe-loading--wrapper {
+    background-color: rgba(8, 24, 52, 0.78) !important;
+    color: #2fd8ff !important;
+}
+
+.vxe-table--render-default .vxe-table--loading .vxe-loading--text,
+.vxe-table--render-default .vxe-table--loading .vxe-loading--default-icon {
+    color: #2fd8ff !important;
+}
+
+.vxe-table--render-default .vxe-header--gutter,
+.vxe-table--render-default .vxe-body--gutter,
+.vxe-table--render-default .vxe-footer--gutter {
+    border-color: rgba(199, 255, 251, 0.28) !important;
+    background-color: rgba(8, 24, 52, 0.88) !important;
+}
+
+.vxe-table--render-default .vxe-table--border-line,
+.vxe-table--render-default .vxe-table--header-border-line {
+    border-color: rgba(199, 255, 251, 0.55) !important;
+}
+
+.vxe-table--render-default .vxe-table--header-wrapper,
+.vxe-table--render-default .vxe-table--header,
+.vxe-table--render-default .vxe-header--row,
+.vxe-table--render-default .vxe-header--column,
+.vxe-table--render-default .vxe-header--column .vxe-cell,
+.ant-table-thead > tr,
+.ant-table-thead > tr > th {
+    background: #14324c !important;
+    color: #d9fffb !important;
+}
+
+.vxe-table--render-default .vxe-header--column,
+.ant-table-thead > tr > th {
+    border-color: rgba(199, 255, 251, 0.28) !important;
+    border-bottom: 1px solid rgba(38, 220, 229, 0.42) !important;
+}
+
+.vxe-table--render-default .vxe-header--column:not(:last-child),
+.ant-table-thead > tr > th:not(:last-child) {
+    border-right: 1px solid rgba(199, 255, 251, 0.12) !important;
+}
+
+.vxe-table--render-default .vxe-header--gutter,
+.ant-table-header {
+    background: #14324c !important;
+}
+
+.ant-table-wrapper,
+.ant-spin-nested-loading,
+.ant-spin-container {
+    background: transparent !important;
+}
+
+.ant-table,
+.ant-table-content,
+.ant-table-scroll,
+.ant-table-body,
+.ant-table-fixed-left,
+.ant-table-fixed-right,
+.ant-table-fixed-left table,
+.ant-table-fixed-right table,
+.ant-table-fixed-left .ant-table-body-inner,
+.ant-table-fixed-right .ant-table-body-inner {
+    background: rgba(8, 24, 52, 0.96) !important;
+}
+
+.ant-table-tbody,
+.ant-table-tbody > tr,
+.ant-table-tbody > tr > td,
+.ant-table-tbody > tr.ant-table-placeholder > td,
+.ant-table-placeholder,
+.ant-table-loading .ant-table,
+.ant-table-loading .ant-table-content,
+.ant-table-loading .ant-table-body,
+.ant-table-loading .ant-table-placeholder,
+.ant-table-empty .ant-table-body,
+.ant-table-empty .ant-table-tbody > tr > td {
+    background: rgba(8, 24, 52, 0.96) !important;
+    color: rgba(255, 255, 255, 0.88) !important;
+}
+
+.ant-table-tbody > tr:hover > td,
+.ant-table-tbody > tr.ant-table-row-hover > td,
+.ant-table-tbody > tr.ant-table-placeholder:hover > td {
+    background: rgba(18, 45, 77, 0.96) !important;
+}
+
+.ant-table-tbody > tr > td,
+.ant-table-placeholder {
+    border-color: rgba(199, 255, 251, 0.24) !important;
+}
+
+.ant-empty,
+.ant-empty-description {
+    color: rgba(255, 255, 255, 0.72) !important;
+}
+
+.ant-table-placeholder .ant-empty-normal,
+.ant-table-placeholder .ant-empty-small {
+    color: rgba(255, 255, 255, 0.72) !important;
+}
+
+.ant-spin-container::after,
+.ant-spin-blur::after {
+    background: rgba(8, 24, 52, 0.78) !important;
+}
+
+.ant-spin-nested-loading > div > .ant-spin {
+    color: #2fd8ff !important;
+}
+
+.vxe-table--body-wrapper,
+.vxe-table--footer-wrapper,
+.vxe-table--main-wrapper,
+.vxe-table--fixed-left-wrapper,
+.vxe-table--fixed-right-wrapper,
+.ant-table-body,
+.ant-table-content,
+.ant-table-scroll,
+.ant-table-fixed-left .ant-table-body-inner,
+.ant-table-fixed-right .ant-table-body-inner {
+    scrollbar-color: rgba(132, 161, 180, 0.58) rgba(8, 24, 52, 0.88);
+}
+
+.vxe-table--body-wrapper::-webkit-scrollbar,
+.vxe-table--footer-wrapper::-webkit-scrollbar,
+.vxe-table--main-wrapper::-webkit-scrollbar,
+.vxe-table--fixed-left-wrapper::-webkit-scrollbar,
+.vxe-table--fixed-right-wrapper::-webkit-scrollbar,
+.ant-table-body::-webkit-scrollbar,
+.ant-table-content::-webkit-scrollbar,
+.ant-table-scroll::-webkit-scrollbar,
+.ant-table-fixed-left .ant-table-body-inner::-webkit-scrollbar,
+.ant-table-fixed-right .ant-table-body-inner::-webkit-scrollbar {
+    width: 9px;
+    height: 9px;
+}
+
+.vxe-table--body-wrapper::-webkit-scrollbar-track,
+.vxe-table--footer-wrapper::-webkit-scrollbar-track,
+.vxe-table--main-wrapper::-webkit-scrollbar-track,
+.vxe-table--fixed-left-wrapper::-webkit-scrollbar-track,
+.vxe-table--fixed-right-wrapper::-webkit-scrollbar-track,
+.vxe-table--body-wrapper::-webkit-scrollbar-track-piece,
+.vxe-table--footer-wrapper::-webkit-scrollbar-track-piece,
+.vxe-table--main-wrapper::-webkit-scrollbar-track-piece,
+.vxe-table--fixed-left-wrapper::-webkit-scrollbar-track-piece,
+.vxe-table--fixed-right-wrapper::-webkit-scrollbar-track-piece,
+.ant-table-body::-webkit-scrollbar-track,
+.ant-table-content::-webkit-scrollbar-track,
+.ant-table-scroll::-webkit-scrollbar-track,
+.ant-table-fixed-left .ant-table-body-inner::-webkit-scrollbar-track,
+.ant-table-fixed-right .ant-table-body-inner::-webkit-scrollbar-track,
+.ant-table-body::-webkit-scrollbar-track-piece,
+.ant-table-content::-webkit-scrollbar-track-piece,
+.ant-table-scroll::-webkit-scrollbar-track-piece,
+.ant-table-fixed-left .ant-table-body-inner::-webkit-scrollbar-track-piece,
+.ant-table-fixed-right .ant-table-body-inner::-webkit-scrollbar-track-piece {
+    border-radius: 10px;
+    background: rgba(8, 24, 52, 0.88);
+}
+
+.vxe-table--body-wrapper::-webkit-scrollbar-thumb,
+.vxe-table--footer-wrapper::-webkit-scrollbar-thumb,
+.vxe-table--main-wrapper::-webkit-scrollbar-thumb,
+.vxe-table--fixed-left-wrapper::-webkit-scrollbar-thumb,
+.vxe-table--fixed-right-wrapper::-webkit-scrollbar-thumb,
+.ant-table-body::-webkit-scrollbar-thumb,
+.ant-table-content::-webkit-scrollbar-thumb,
+.ant-table-scroll::-webkit-scrollbar-thumb,
+.ant-table-fixed-left .ant-table-body-inner::-webkit-scrollbar-thumb,
+.ant-table-fixed-right .ant-table-body-inner::-webkit-scrollbar-thumb {
+    min-height: 44px;
+    border: 2px solid rgba(8, 24, 52, 0.88);
+    border-radius: 10px;
+    background: rgba(132, 161, 180, 0.58);
+    background-clip: padding-box;
+}
+
+.vxe-table--body-wrapper::-webkit-scrollbar-thumb:hover,
+.vxe-table--footer-wrapper::-webkit-scrollbar-thumb:hover,
+.vxe-table--main-wrapper::-webkit-scrollbar-thumb:hover,
+.vxe-table--fixed-left-wrapper::-webkit-scrollbar-thumb:hover,
+.vxe-table--fixed-right-wrapper::-webkit-scrollbar-thumb:hover,
+.ant-table-body::-webkit-scrollbar-thumb:hover,
+.ant-table-content::-webkit-scrollbar-thumb:hover,
+.ant-table-scroll::-webkit-scrollbar-thumb:hover,
+.ant-table-fixed-left .ant-table-body-inner::-webkit-scrollbar-thumb:hover,
+.ant-table-fixed-right .ant-table-body-inner::-webkit-scrollbar-thumb:hover {
+    background: rgba(132, 161, 180, 0.82);
+    background-clip: padding-box;
+}
+
+.vxe-table--body-wrapper::-webkit-scrollbar-button,
+.vxe-table--footer-wrapper::-webkit-scrollbar-button,
+.vxe-table--main-wrapper::-webkit-scrollbar-button,
+.vxe-table--fixed-left-wrapper::-webkit-scrollbar-button,
+.vxe-table--fixed-right-wrapper::-webkit-scrollbar-button,
+.ant-table-body::-webkit-scrollbar-button,
+.ant-table-content::-webkit-scrollbar-button,
+.ant-table-scroll::-webkit-scrollbar-button,
+.ant-table-fixed-left .ant-table-body-inner::-webkit-scrollbar-button,
+.ant-table-fixed-right .ant-table-body-inner::-webkit-scrollbar-button {
+    display: none;
+    width: 0;
+    height: 0;
+    background: transparent;
+}
+
+.vxe-table--body-wrapper::-webkit-scrollbar-corner,
+.vxe-table--footer-wrapper::-webkit-scrollbar-corner,
+.vxe-table--main-wrapper::-webkit-scrollbar-corner,
+.vxe-table--fixed-left-wrapper::-webkit-scrollbar-corner,
+.vxe-table--fixed-right-wrapper::-webkit-scrollbar-corner,
+.ant-table-body::-webkit-scrollbar-corner,
+.ant-table-content::-webkit-scrollbar-corner,
+.ant-table-scroll::-webkit-scrollbar-corner,
+.ant-table-fixed-left .ant-table-body-inner::-webkit-scrollbar-corner,
+.ant-table-fixed-right .ant-table-body-inner::-webkit-scrollbar-corner {
+    background: rgba(8, 24, 52, 0.88);
+}
