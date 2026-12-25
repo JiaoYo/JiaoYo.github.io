@@ -1,1 +1,0 @@
-(window.webpackJsonp=window.webpackJsonp||[]).push([["exception-404"],{cc89:function(e,t,n){"use strict";n.r(t);var o={components:{ExceptionPage:n("2af9").a}},c=n("2877"),a=Object(c.a)(o,(function(){var e=this.$createElement;return(this._self._c||e)("exception-page",{attrs:{type:"404","show-logout":""}})}),[],!1,null,"806d6072",null);t.default=a.exports}}]);
