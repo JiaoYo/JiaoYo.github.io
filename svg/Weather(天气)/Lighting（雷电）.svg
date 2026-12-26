@@ -1,0 +1,19 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 85.05 150">
+    <defs>
+        <style>.cls-1{fill:url(#未命名的渐变_37);}.cls-2{opacity:0.2;}</style>
+        <linearGradient id="未命名的渐变_37" x1="3.64" y1="143.34" x2="85.3" y2="1.9" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#ffd470"/>
+            <stop offset="1" stop-color="#ffa620"/>
+        </linearGradient>
+    </defs>
+    <title>Lighting（雷电）</title>
+    <g id="图层_2" data-name="图层 2">
+        <g id="图层_21" data-name="图层 21">
+            <g id="Lighting_雷电_" data-name="Lighting（雷电）">
+                <path class="cls-1" d="M82,76H57.83L84.08,4.11A3.05,3.05,0,0,0,79.18.79L1,70.66a3,3,0,0,0,2,5.32H38.62L13.09,145.89a3,3,0,0,0,5.05,3.17l66-67.9A3.05,3.05,0,0,0,82,76Z"/>
+            </g>
+        </g>
+    </g>
+</svg>

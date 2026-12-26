@@ -1,0 +1,68 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 20.28">
+    <defs>
+        <style>.cls-1{opacity:0.2;}.cls-2{fill:#5ac8f7;}.cls-3{fill:#3c86a6;}.cls-4{opacity:0.4;}.cls-5{opacity:0.2;}</style>
+    </defs>
+    <title>看板1</title>
+    <g id="图层_2" data-name="图层 2">
+        <g id="组件">
+            <g id="看板1">
+                <g class="cls-1">
+                    <path class="cls-2" d="M148.75,6.24h-16.3l-1.72,3.19H19.27L17.55,6.24H1.25L.07,7.42V12.9H64.76l.68-1.19h19l.68,1.19h64.79V7.42Z"/>
+                </g>
+                <path class="cls-3" d="M150,13H85.1l-.68-1.18H65.49L64.8,13H0V7.39L1.22,6.17H17.6l1.71,3.18H130.69l1.71-3.18h16.38L150,7.39Zm-64.81-.14h64.66V7.45l-1.13-1.13H132.49L130.78,9.5H19.22L17.51,6.32H1.28L.15,7.45v5.38H64.72l.68-1.19H84.5Z"/>
+                <g class="cls-1">
+                    <polygon class="cls-2" points="50.39 12.9 33.17 12.9 35.17 9.43 52.39 9.43 50.39 12.9"/>
+                </g>
+                <g class="cls-1">
+                    <polygon class="cls-2" points="99.03 12.9 85.14 12.9 84.46 11.71 65.44 11.71 64.76 12.9 50.87 12.9 52.88 9.43 97.03 9.43 97.03 9.43 99.03 12.9"/>
+                </g>
+                <g class="cls-1">
+                    <polygon class="cls-2" points="32.02 12.9 31.1 12.9 33.1 9.43 34.03 9.43 32.02 12.9"/>
+                </g>
+                <g class="cls-1">
+                    <polygon class="cls-2" points="99.47 12.9 116.69 12.9 114.68 9.43 97.46 9.43 99.47 12.9"/>
+                </g>
+                <g class="cls-1">
+                    <polygon class="cls-2" points="117.83 12.9 118.76 12.9 116.75 9.43 115.83 9.43 117.83 12.9"/>
+                </g>
+                <rect class="cls-2" x="0.07" y="14.04" width="64.09" height="0.07"/>
+                <rect class="cls-2" x="0.07" y="13.05" width="0.32" height="0.59"/>
+                <path class="cls-2" d="M.47,13.71H0V13H.47Zm-.32-.15H.32v-.44H.15Z"/>
+                <rect class="cls-2" x="0.9" y="13.05" width="0.15" height="0.59"/>
+                <rect class="cls-2" x="0.82" y="12.97" width="0.29" height="0.73"/>
+                <rect class="cls-2" x="26.75" y="13.05" width="0.32" height="0.59"/>
+                <path class="cls-2" d="M27.15,13.71h-.47V13h.47Zm-.32-.15H27v-.44h-.17Z"/>
+                <g class="cls-4">
+                    <polygon class="cls-2" points="24.54 13.63 3.45 13.63 3.79 13.05 24.88 13.05 24.54 13.63"/>
+                </g>
+                <rect class="cls-2" x="27.58" y="13.05" width="0.15" height="0.59"/>
+                <rect class="cls-2" x="27.5" y="12.97" width="0.29" height="0.73"/>
+                <rect class="cls-2" x="49.66" y="13.05" width="0.32" height="0.59"/>
+                <path class="cls-2" d="M50.06,13.71h-.47V13h.47Zm-.32-.15h.17v-.44h-.17Z"/>
+                <rect class="cls-2" x="50.48" y="13.05" width="0.15" height="0.59"/>
+                <rect class="cls-2" x="50.41" y="12.97" width="0.29" height="0.73"/>
+                <rect class="cls-2" x="64.58" y="13.05" width="0.15" height="0.59"/>
+                <rect class="cls-2" x="64.51" y="12.97" width="0.29" height="0.73"/>
+                <rect class="cls-2" x="85.83" y="14.04" width="64.09" height="0.07"/>
+                <rect class="cls-2" x="149.6" y="13.05" width="0.32" height="0.59" transform="translate(299.53 26.68) rotate(-180)"/>
+                <path class="cls-2" d="M150,13.71h-.47V13H150Zm-.32-.15h.17v-.44h-.17Z"/>
+                <rect class="cls-2" x="148.96" y="13.05" width="0.15" height="0.59" transform="translate(298.06 26.68) rotate(-180)"/>
+                <rect class="cls-2" x="148.88" y="12.97" width="0.29" height="0.73"/>
+                <rect class="cls-2" x="122.92" y="13.05" width="0.32" height="0.59" transform="translate(246.17 26.68) rotate(-180)"/>
+                <path class="cls-2" d="M123.32,13.71h-.47V13h.47Zm-.32-.15h.17v-.44H123Z"/>
+                <g class="cls-4">
+                    <polygon class="cls-2" points="125.12 13.63 146.21 13.63 146.55 13.05 125.46 13.05 125.12 13.63"/>
+                </g>
+                <rect class="cls-2" x="122.28" y="13.05" width="0.15" height="0.59" transform="translate(244.7 26.68) rotate(-180)"/>
+                <rect class="cls-2" x="122.2" y="12.97" width="0.29" height="0.73"/>
+                <rect class="cls-2" x="100.02" y="13.05" width="0.32" height="0.59" transform="translate(200.35 26.68) rotate(-180)"/>
+                <path class="cls-2" d="M100.41,13.71h-.47V13h.47Zm-.32-.15h.17v-.44h-.17Z"/>
+                <rect class="cls-2" x="99.37" y="13.05" width="0.15" height="0.59" transform="translate(198.88 26.68) rotate(-180)"/>
+                <rect class="cls-2" x="99.3" y="12.97" width="0.29" height="0.73"/>
+                <rect class="cls-2" x="85.27" y="13.05" width="0.15" height="0.59" transform="translate(170.69 26.68) rotate(-180)"/>
+                <rect class="cls-2" x="85.2" y="12.97" width="0.29" height="0.73"/>
+            </g>
+        </g>
+    </g>
+</svg>

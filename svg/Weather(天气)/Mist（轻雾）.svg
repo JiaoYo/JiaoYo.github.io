@@ -1,0 +1,21 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 150 73.13">
+    <defs>
+        <style>.cls-1{fill:url(#雾);}.cls-2{fill:url(#雾-2);}.cls-3{opacity:0.2;}</style>
+        <linearGradient id="雾" y1="13.3" x2="150" y2="13.3" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#e3f0f6"/>
+            <stop offset="1" stop-color="#93a7b1"/>
+        </linearGradient>
+        <linearGradient id="雾-2" y1="59.83" y2="59.83" xlink:href="#雾"/>
+    </defs>
+    <title>Mist（轻雾）</title>
+    <g id="图层_2" data-name="图层 2">
+        <g id="图层_21" data-name="图层 21">
+            <g id="Mist_轻雾_" data-name="Mist（轻雾）">
+                <path class="cls-1" d="M136.7,26.61H13.3A13.31,13.31,0,0,1,13.3,0H136.7a13.31,13.31,0,0,1,0,26.61Z"/>
+                <path class="cls-2" d="M136.7,73.13H13.3a13.31,13.31,0,0,1,0-26.61H136.7a13.31,13.31,0,0,1,0,26.61Z"/>
+            </g>
+        </g>
+    </g>
+</svg>

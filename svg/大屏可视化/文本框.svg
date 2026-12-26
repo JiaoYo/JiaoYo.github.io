@@ -1,0 +1,15 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 20.28">
+    <defs>
+        <style>.cls-1{fill:#5ac8f7;fill-opacity:0.2;}.cls-2{fill:#f7f3de;}.cls-3{opacity:0.2;}</style>
+    </defs>
+    <title>文本框</title>
+    <g id="图层_2" data-name="图层 2">
+        <g id="组件">
+            <g id="文本框">
+                <rect class="cls-1" x="4.58" y="1.68" width="145.42" height="16.92"/>
+                <rect class="cls-2" y="1.68" width="3.38" height="16.92"/>
+            </g>
+        </g>
+    </g>
+</svg>

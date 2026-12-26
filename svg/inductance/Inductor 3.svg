@@ -1,0 +1,8 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="25" height="2"><defs>
+        <style type="text/css">
+          @font-face {
+            font-family: 'topology';
+            src: url('http://at.alicdn.com/t/font_1331132_h688rvffmbc.ttf?t=1569311680797') format('truetype');
+          }
+        </style>
+      </defs><g><path fill="none" stroke="#000000" paint-order="fill stroke markers" d="" stroke-linejoin="round" stroke-miterlimit="10" stroke-dasharray=""></path><path fill="none" stroke="#000000" paint-order="fill stroke markers" d=" M 0 2 L 4.5 2 C 4.5 0.8954305003384131 5.395430500338413 2.220446049250313e-16 6.5 0 C 7.6045694996615865 0 8.5 0.8954305003384126 8.5 1.9999999999999996 C 8.5 0.8954305003384126 9.395430500338414 0 10.5 -2.220446049250313e-16 C 11.604569499661586 -4.440892098500626e-16 12.5 0.8954305003384124 12.5 1.9999999999999993 C 12.5 0.8954305003384124 13.395430500338414 0 14.5 -2.220446049250313e-16 C 15.604569499661586 -4.440892098500626e-16 16.5 0.8954305003384122 16.5 1.9999999999999991 C 16.5 0.8954305003384122 17.395430500338414 -2.220446049250313e-16 18.5 -4.440892098500626e-16 C 19.604569499661586 -6.661338147750939e-16 20.5 0.8954305003384122 20.5 1.9999999999999991 L 25 2" stroke-linejoin="round" stroke-miterlimit="10" stroke-dasharray=""></path></g></svg>
