@@ -1,0 +1,1 @@
+import{R as o,b as t,o as r,e as n}from"./index-Cjly8pkX.js";const a={class:"inline-block",viewBox:"0 0 24 24",width:"1em",height:"1em"};function l(s,e){return r(),t("svg",a,e[0]||(e[0]=[n("path",{fill:"currentColor",d:"M13 14h-2V9h2m0 9h-2v-2h2M1 21h22L12 2z"},null,-1)]))}const c=o({name:"mdi-alert",render:l});export{c as I};
