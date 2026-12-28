@@ -1,0 +1,8 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="15.625" height="25"><defs>
+        <style type="text/css">
+          @font-face {
+            font-family: 'topology';
+            src: url('http://at.alicdn.com/t/font_1331132_h688rvffmbc.ttf?t=1569311680797') format('truetype');
+          }
+        </style>
+      </defs><g><path fill="none" stroke="#000000" paint-order="fill stroke markers" d=" M 3.9062500000000004 16.40625 L 0 16.40625 L 7.812500000000001 25 L 15.625000000000002 16.40625 L 11.71875 16.40625 L 11.71875 8.59375 L 15.625000000000002 8.59375 L 7.812500000000001 0 L 0 8.59375 L 3.9062500000000004 8.59375 Z" stroke-miterlimit="10" stroke-dasharray=""></path><path fill="none" stroke="#000000" paint-order="fill stroke markers" d="" stroke-miterlimit="10" stroke-dasharray=""></path></g></svg>
