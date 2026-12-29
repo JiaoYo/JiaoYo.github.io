@@ -1,0 +1,16 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 60.81">
+    <defs>
+        <style>.cls-1,.cls-2,.cls-3{fill:#5ac8f7;}.cls-1{opacity:0.85;}.cls-2{opacity:0.55;}.cls-3{opacity:0.35;}.cls-4{opacity:0.2;}</style>
+    </defs>
+    <title>箭头</title>
+    <g id="图层_2" data-name="图层 2">
+        <g id="组件">
+            <g id="箭头">
+                <polygon class="cls-1" points="59.78 29.74 28.71 60.81 0.68 60.81 0 60.13 30.41 29.74 0.67 0 30.06 0 59.78 29.74"/>
+                <polygon class="cls-2" points="104.89 29.74 73.82 60.81 45.79 60.81 45.11 60.13 75.52 29.74 45.78 0 75.17 0 104.89 29.74"/>
+                <polygon class="cls-3" points="150 29.74 118.92 60.81 90.9 60.81 90.22 60.13 120.62 29.74 90.89 0 120.28 0 150 29.74"/>
+            </g>
+        </g>
+    </g>
+</svg>
