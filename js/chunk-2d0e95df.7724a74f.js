@@ -1,1 +1,0 @@
-(window.webpackJsonp=window.webpackJsonp||[]).push([["chunk-2d0e95df"],{"8cdb":function(e,n,t){"use strict";t.r(n);var a={name:"404"},c=t("2877"),s=Object(c.a)(a,(function(){var e=this.$createElement;return(this._self._c||e)("div",[this._v(" 404 page ")])}),[],!1,null,"99b8a798",null);n.default=s.exports}}]);
