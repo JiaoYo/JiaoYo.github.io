@@ -1,0 +1,22 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 85.16 150">
+    <defs>
+        <style>.cls-1{fill:#90bdcf;}.cls-2{fill:url(#未命名的渐变_322);}.cls-3{fill:url(#未命名的渐变_322-2);}.cls-4{opacity:0.2;}</style>
+        <linearGradient id="未命名的渐变_322" x1="-808.17" y1="-656.91" x2="-808.17" y2="-742.06" gradientTransform="translate(-656.91 818.32) rotate(90)" gradientUnits="userSpaceOnUse">
+            <stop offset="0.2" stop-color="#90bdcf"/>
+            <stop offset="1" stop-color="#e6f0f7"/>
+        </linearGradient>
+        <linearGradient id="未命名的渐变_322-2" x1="-786.55" y1="-656.91" x2="-786.55" y2="-742.06" xlink:href="#未命名的渐变_322"/>
+    </defs>
+    <title>Gale（8级风）</title>
+    <g id="图层_2" data-name="图层 2">
+        <g id="图层_21" data-name="图层 21">
+            <g id="Gale_8级风_" data-name="Gale（8级风）">
+                <path class="cls-1" d="M10.16,150A10.16,10.16,0,0,1,0,139.84V10.16a10.16,10.16,0,1,1,20.31,0V139.84A10.16,10.16,0,0,1,10.16,150Z"/>
+                <path class="cls-2" d="M75,20.31H10.16A10.16,10.16,0,1,1,10.16,0H75a10.16,10.16,0,1,1,0,20.31Z"/>
+                <path class="cls-3" d="M10.17,63.54a10.15,10.15,0,0,1-5.65-18.6L69.37,1.71a10.15,10.15,0,1,1,11.26,16.9L15.79,61.83A10.06,10.06,0,0,1,10.17,63.54Z"/>
+            </g>
+        </g>
+    </g>
+</svg>

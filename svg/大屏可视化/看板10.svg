@@ -1,0 +1,76 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 150.77 20.28">
+    <defs>
+        <style>.cls-1{fill:none;}.cls-2{clip-path:url(#clip-path);}.cls-3{stroke:#3c86a6;stroke-miterlimit:10;fill:url(#未命名的渐变_34);}.cls-4{fill:#5ac8f7;}.cls-5{fill:#3c86a6;}.cls-6{opacity:0.6;}.cls-7{fill:url(#未命名的渐变_23);}.cls-8{fill:#2e7999;}.cls-9{fill:url(#未命名的渐变_5);}.cls-10{fill:url(#未命名的渐变_61);}.cls-11{fill:url(#未命名的渐变_56);}.cls-12{fill:url(#未命名的渐变_43);}.cls-13{opacity:0.2;}</style>
+        <clipPath id="clip-path" transform="translate(0.38)">
+            <polygon class="cls-1" points="149.88 4.01 0.12 4.01 3.05 10.05 27.28 10.05 28.77 12.7 47.15 12.7 48.72 15.35 101.18 15.35 102.75 12.7 121.13 12.7 122.67 10.05 146.95 10.05 149.88 4.01"/>
+        </clipPath>
+        <linearGradient id="未命名的渐变_34" x1="0.5" y1="9.68" x2="150.27" y2="9.68" gradientUnits="userSpaceOnUse">
+            <stop offset="0.45" stop-color="#5ac8f7" stop-opacity="0.04"/>
+            <stop offset="1" stop-color="#5ac8f7" stop-opacity="0.2"/>
+        </linearGradient>
+        <linearGradient id="未命名的渐变_23" x1="2.72" y1="10.65" x2="148.04" y2="10.65" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#3c86a6" stop-opacity="0"/>
+            <stop offset="0.5" stop-color="#3c86a6"/>
+            <stop offset="1" stop-color="#3c86a6" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="未命名的渐变_5" x1="75.36" y1="15.35" x2="75.36" y2="10.05" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#5ac8f7" stop-opacity="0.8"/>
+            <stop offset="1" stop-color="#2a6aaf" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="未命名的渐变_61" x1="74.97" y1="15.43" x2="74.97" y2="10.01" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#5ac8f7"/>
+            <stop offset="1" stop-color="#5ac8f7" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="未命名的渐变_56" x1="74.97" y1="15.43" x2="74.97" y2="10.01" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#cff"/>
+            <stop offset="0.01" stop-color="#cff" stop-opacity="0.96"/>
+            <stop offset="0.05" stop-color="#cff" stop-opacity="0.78"/>
+            <stop offset="0.09" stop-color="#cff" stop-opacity="0.61"/>
+            <stop offset="0.14" stop-color="#cff" stop-opacity="0.47"/>
+            <stop offset="0.19" stop-color="#cff" stop-opacity="0.34"/>
+            <stop offset="0.25" stop-color="#cff" stop-opacity="0.23"/>
+            <stop offset="0.32" stop-color="#cff" stop-opacity="0.15"/>
+            <stop offset="0.4" stop-color="#cff" stop-opacity="0.08"/>
+            <stop offset="0.49" stop-color="#cff" stop-opacity="0.03"/>
+            <stop offset="0.63" stop-color="#cff" stop-opacity="0.01"/>
+            <stop offset="1" stop-color="#cff" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="未命名的渐变_43" x1="74.97" y1="15.5" x2="74.97" y2="9.97" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#5cffff"/>
+            <stop offset="0.01" stop-color="#5cffff" stop-opacity="0.96"/>
+            <stop offset="0.05" stop-color="#5cffff" stop-opacity="0.78"/>
+            <stop offset="0.09" stop-color="#5cffff" stop-opacity="0.61"/>
+            <stop offset="0.14" stop-color="#5cffff" stop-opacity="0.47"/>
+            <stop offset="0.2" stop-color="#5cffff" stop-opacity="0.34"/>
+            <stop offset="0.25" stop-color="#5cffff" stop-opacity="0.23"/>
+            <stop offset="0.32" stop-color="#5cffff" stop-opacity="0.15"/>
+            <stop offset="0.4" stop-color="#5cffff" stop-opacity="0.08"/>
+            <stop offset="0.49" stop-color="#5cffff" stop-opacity="0.03"/>
+            <stop offset="0.63" stop-color="#5cffff" stop-opacity="0.01"/>
+            <stop offset="1" stop-color="#5cffff" stop-opacity="0"/>
+        </linearGradient>
+    </defs>
+    <title>看板10</title>
+    <g id="图层_2" data-name="图层 2">
+        <g id="组件">
+            <g id="看板10">
+                <g class="cls-2">
+                    <polygon class="cls-3" points="67.89 4.01 0.5 4.01 0.5 15.35 67.89 15.35 150.27 15.35 150.27 4.01 67.89 4.01"/>
+                    <path class="cls-4" d="M149.88,15.35v0Z" transform="translate(0.38)"/>
+                </g>
+                <path class="cls-5" d="M101.22,15.43H48.68l-1.57-2.66H28.73l-1.5-2.65H3L0,3.94H150l-3,6.18H122.71l-1.54,2.65H102.79Zm-52.46-.15h52.38l1.57-2.65h18.38L122.63,10H146.9l2.87-5.88H.23L3.1,10H27.32l1.49,2.66H47.2Z" transform="translate(0.38)"/>
+                <g class="cls-6">
+                    <polygon class="cls-7" points="100.43 13.37 50.23 13.37 48.67 10.72 30.31 10.72 28.82 8.07 2.72 8.07 2.72 7.92 28.9 7.92 30.4 10.57 48.75 10.57 50.32 13.22 100.35 13.22 101.92 10.57 120.29 10.57 121.83 7.92 148.04 7.92 148.04 8.07 121.91 8.07 120.37 10.72 102 10.72 100.43 13.37"/>
+                </g>
+                <image width="663" height="49" transform="translate(26.74 9.15) scale(0.15)" xlink:href="data:image/png;base64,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"/>
+                <polygon class="cls-8" points="101.58 15.37 49.09 15.37 49.09 15.36 47.53 12.72 29.14 12.72 29.14 12.71 27.64 10.06 27.67 10.04 29.16 12.68 47.55 12.68 47.55 12.69 49.11 15.34 101.56 15.34 103.12 12.68 121.5 12.68 123.04 10.04 123.07 10.06 121.53 12.72 103.14 12.72 101.58 15.37"/>
+                <polyline class="cls-9" points="27.66 10.05 29.15 12.7 47.54 12.7 49.1 15.35 101.56 15.35 103.13 12.7 121.51 12.7 123.06 10.05"/>
+                <path class="cls-10" d="M101.18,15.43H48.72a.07.07,0,0,1-.06,0l-1.55-2.62H28.77a.05.05,0,0,1-.06,0l-1.5-2.65.13-.07,1.47,2.62H47.15a.09.09,0,0,1,.07,0l1.54,2.62h52.38l1.55-2.62a.06.06,0,0,1,.06,0h18.34L122.61,10l.13.07-1.55,2.66a.06.06,0,0,1-.06,0H102.79l-1.54,2.62A.1.1,0,0,1,101.18,15.43Z" transform="translate(0.38)"/>
+                <path class="cls-11" d="M101.18,15.43H48.72a.07.07,0,0,1-.06,0l-1.55-2.62H28.77a.05.05,0,0,1-.06,0l-1.5-2.65.13-.07,1.47,2.62H47.15a.09.09,0,0,1,.07,0l1.54,2.62h52.38l1.55-2.62a.06.06,0,0,1,.06,0h18.34L122.61,10l.13.07-1.55,2.66a.06.06,0,0,1-.06,0H102.79l-1.54,2.62A.1.1,0,0,1,101.18,15.43Z" transform="translate(0.38)"/>
+                <path class="cls-12" d="M101.18,15.5H48.72a.17.17,0,0,1-.13-.07l-1.52-2.58H28.77a.16.16,0,0,1-.13-.08l-1.49-2.65L27.4,10l1.46,2.57H47.15a.16.16,0,0,1,.13.07l1.52,2.59h52.3l1.52-2.59a.17.17,0,0,1,.13-.07h18.3L122.54,10l.26.15-1.54,2.65a.16.16,0,0,1-.13.08h-18.3l-1.52,2.58A.17.17,0,0,1,101.18,15.5Z" transform="translate(0.38)"/>
+            </g>
+        </g>
+    </g>
+</svg>
