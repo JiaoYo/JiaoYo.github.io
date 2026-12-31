@@ -1,1 +1,0 @@
-import{_ as o}from"./exception-base.vue_vue_type_script_setup_true_lang-BFO7Fa29.js";import{d as n,o as t,k as a}from"./index-BqQjV5sE.js";const m=n({name:"404",__name:"index",setup(_){return(c,s)=>{const e=o;return t(),a(e,{type:"404"})}}});export{m as default};
